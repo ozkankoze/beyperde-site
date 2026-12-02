@@ -69,7 +69,7 @@ def render_products(G, catalog):
             if ck == 'perde':
                 extra = quiz_block(G, lang)
             if ck in G['SUBS'].CAT_MODELS:
-                cards = []
+                mcards = []
                 for sid, n, d, link in G['SUBS'].CAT_MODELS[ck]:
                     if isinstance(link, str):
                         links = [(MOD_TXT['more'][lang], url(lang, f'urunler/{ck}/{link}'))]
@@ -77,9 +77,9 @@ def render_products(G, catalog):
                         links = [(tx(D.PRODUCTS[s_][1], lang), url(lang, f'urunler/{ck}/{s_}')) for s_ in link]
                     else:
                         links = [(MOD_TXT['more'][lang], url(lang, sub_path(ck, None, sid)))]
-                    cards.append((sid, tx(n, lang), tx(d, lang), '', links))
-                extra = models_section(G, lang, cards, MOD_TXT['h_cat'][lang], 'cesitler') + extra
-            grid = '' if ck == 'hali' else f'<section class="band tight"><div class="wrap"><h2 class="sr">{tx(c["name"], lang)}</h2><div class="pgrid pgrid-4">{cards}</div></div></section>'
+                    mcards.append((sid, tx(n, lang), tx(d, lang), '', links))
+                extra = models_section(G, lang, mcards, MOD_TXT['h_cat'][lang], 'cesitler') + extra
+            grid = '' if ck in G['SUBS'].CAT_MODELS else f'<section class="band tight"><div class="wrap"><h2 class="sr">{tx(c["name"], lang)}</h2><div class="pgrid pgrid-4">{cards}</div></div></section>'
             title = {'tr': f'{tx(c["name"], "tr")} — Modeller, Kumaşlar ve Montaj | Bey Perde',
                      'en': f'{tx(c["name"], "en")} — Types, Fabrics and Fitting | Bey Perde',
                      'ar': f'{tx(c["name"], "ar")} — الأنواع والأقمشة والتركيب | باي بردة'}[lang]
