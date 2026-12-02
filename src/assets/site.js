@@ -87,7 +87,7 @@
     ar: { close: 'إغلاق', prev: 'السابق', next: 'التالي', photo: 'صورة' },
   }[BP.lang || 'tr'];
   const arrow = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-  let lb, list = [], cur = 0, opener = null;
+  let lb, list = [], cur = 0, opener = null, z = 1, tx = 0, ty = 0, resetZoom = () => {};
   function build() {
     lb = d.createElement('div');
     lb.className = 'lb'; lb.hidden = true;
@@ -107,13 +107,52 @@
       else if (ev.key === 'ArrowLeft') show(cur + (rtl ? 1 : -1));
       trap(lb, ev);
     });
-    let sx = null;
-    const fig = $('.lb-fig', lb);
-    fig.addEventListener('touchstart', (e) => { sx = e.touches[0].clientX; }, { passive: true });
-    fig.addEventListener('touchend', (e) => { if (sx === null) return; const dx = e.changedTouches[0].clientX - sx; if (Math.abs(dx) > 50) show(cur + ((dx < 0) !== rtl ? 1 : -1)); sx = null; });
+    // yakınlaştırma: mobilde iki parmakla büyütme + çift dokunma, masaüstünde fotoğrafa tıklayınca büyütme
+    const fig = $('.lb-fig', lb), im = $('img', fig);
+    const clampXY = () => { const mx = im.clientWidth * (z - 1) / 2, my = im.clientHeight * (z - 1) / 2; tx = Math.max(-mx, Math.min(mx, tx)); ty = Math.max(-my, Math.min(my, ty)); };
+    const apply = () => { clampXY(); im.style.transform = z > 1 ? `translate(${tx}px,${ty}px) scale(${z})` : ''; fig.classList.toggle('zoomed', z > 1); };
+    const zoomAt = (nz, cx, cy) => { const r = im.getBoundingClientRect(), ox = cx - (r.left + r.width / 2), oy = cy - (r.top + r.height / 2); const k = nz / z; tx = (tx - ox) * k + ox; ty = (ty - oy) * k + oy; z = nz; if (z <= 1.01) { z = 1; tx = ty = 0; } apply(); };
+    resetZoom = () => { z = 1; tx = ty = 0; apply(); };
+    let sx = null, sy = 0, px = 0, py = 0, d0 = 0, z0 = 1, pinched = false, lastTap = 0;
+    const dist = (t) => Math.hypot(t[0].clientX - t[1].clientX, t[0].clientY - t[1].clientY);
+    fig.addEventListener('touchstart', (e) => {
+      if (e.touches.length === 2) { d0 = dist(e.touches); z0 = z; pinched = true; sx = null; return; }
+      const t = e.touches[0]; sx = t.clientX; sy = t.clientY; px = tx; py = ty; pinched = false;
+    }, { passive: true });
+    fig.addEventListener('touchmove', (e) => {
+      if (e.touches.length === 2 && d0) {
+        e.preventDefault();
+        const t = e.touches, cx = (t[0].clientX + t[1].clientX) / 2, cy = (t[0].clientY + t[1].clientY) / 2;
+        zoomAt(Math.max(1, Math.min(3, z0 * dist(t) / d0)), cx, cy);
+      } else if (e.touches.length === 1 && z > 1 && sx !== null) {
+        e.preventDefault(); tx = px + e.touches[0].clientX - sx; ty = py + e.touches[0].clientY - sy; apply();
+      }
+    }, { passive: false });
+    fig.addEventListener('touchend', (e) => {
+      if (e.touches.length) return;
+      d0 = 0;
+      const t = e.changedTouches[0];
+      if (!pinched && sx !== null) {
+        const dx = t.clientX - sx, dy = t.clientY - sy, now = Date.now();
+        if (Math.abs(dx) < 10 && Math.abs(dy) < 10) {
+          if (now - lastTap < 300) { zoomAt(z > 1 ? 1 : 2.5, t.clientX, t.clientY); lastTap = 0; e.preventDefault(); }
+          else lastTap = now;
+        } else if (z === 1 && Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(cur + ((dx < 0) !== rtl ? 1 : -1));
+      }
+      sx = null;
+    });
+    im.addEventListener('click', (e) => { if (e.pointerType === 'touch' || matchMedia('(hover: none)').matches) return; e.stopPropagation(); zoomAt(z > 1 ? 1 : 2.2, e.clientX, e.clientY); });
+    fig.addEventListener('mousemove', (e) => {
+      if (z <= 1) return;
+      const r = fig.getBoundingClientRect();
+      tx = -((e.clientX - r.left) / r.width - 0.5) * im.clientWidth * (z - 1);
+      ty = -((e.clientY - r.top) / r.height - 0.5) * im.clientHeight * (z - 1);
+      apply();
+    });
   }
   function show(i) {
     cur = (i + list.length) % list.length;
+    resetZoom();
     const a = list[cur], img = $('img', a);
     const im = $('.lb-fig img', lb);
     im.src = a.getAttribute('href'); im.alt = (img && img.alt) || '';
@@ -126,7 +165,7 @@
     list = $$(`[data-lb="${a.dataset.lb}"]`).filter((x) => !x.closest('[hidden]'));
     opener = a; lb.hidden = false; lock(true); show(list.indexOf(a)); $('.lb-x', lb).focus();
   }
-  function close() { lb.hidden = true; lock(false); if (opener) opener.focus({ preventScroll: true }); }
+  function close() { resetZoom(); lb.hidden = true; lock(false); if (opener) opener.focus({ preventScroll: true }); }
   d.addEventListener('click', (ev) => {
     const a = ev.target.closest('[data-lb]');
     if (a) { ev.preventDefault(); open(a); return; }
