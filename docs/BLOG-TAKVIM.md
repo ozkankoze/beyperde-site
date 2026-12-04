@@ -28,7 +28,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-01 | Hazır | sile-duvar-kagidi | Şile'de duvar kağıdı: nemli ve deniz kenarındaki evlerde doğru seçim — *şile duvar kağıdı* |
 | ✅ 2026-12-02 | Hazır | rustik-perde-nedir | Rustik perde nedir? |
 | ✅ 2026-12-03 | Hazır | cekmekoy-tul-perde | Çekmeköy'de tül perde: ışık, mahremiyet ve kumaş seçimi — *çekmeköy tül perde* |
-| 2026-12-04 | Hazır | motorlu-perde-sistemleri-nedir | Motorlu perde sistemleri nedir? |
+| ✅ 2026-12-04 | Hazır | motorlu-perde-sistemleri-nedir | Motorlu perde sistemleri nedir? |
 | 2026-12-05 | Yazılacak | cekmekoy-dosemelik-kumas | Çekmeköy'de döşemelik kumaş: koltuk ve sandalye için seçim — *çekmeköy döşemelik kumaş* |
 | 2026-12-06 | Hazır | duvar-kagidi-mi-boya-mi | Duvar kağıdı mı boya mı? |
 | 2026-12-07 | Yazılacak | beykoz-motorlu-perde | Beykoz'da motorlu perde: geniş cam cepheler ve manzaralı salonlar — *beykoz motorlu perde* |
