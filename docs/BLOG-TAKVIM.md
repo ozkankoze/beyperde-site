@@ -33,12 +33,13 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-06 | Hazır | duvar-kagidi-mi-boya-mi | Duvar kağıdı mı boya mı? |
 | ✅ 2026-12-07 | Hazır | beykoz-motorlu-perde | Beykoz'da motorlu perde: geniş cam cepheler ve manzaralı salonlar — *beykoz motorlu perde* |
 | 2026-12-08 | Kaldırıldı (tekstil duvar kağıdı satılmıyor) | tekstil-duvar-kagidi-nedir | Tekstil duvar kağıdı nedir? |
+| ✅ 2026-12-08 | Hazır | kornis-mi-ray-mi | Korniş mi ray mı? Tavan rayı, duvar rayı ve rustik boru farkı (yedek konu 1) — *korniş mi ray mı* |
 | 2026-12-09 | Yazılacak | perde-nasil-yikanir | Perde nasıl yıkanır? Tül, fon ve stor için bakım rehberi — *perde yıkama* |
 | 2026-12-10 | Hazır | villa-perde-secimi | Villa ve lüks konutlar için perde seçimi |
 
 ## Yedek konular (takvim bitince sırayla)
 
-1. Korniş mi ray mı? Tavan rayı, duvar rayı ve rustik boru farkı
+1. ~~Korniş mi ray mı? Tavan rayı, duvar rayı ve rustik boru farkı~~ (2026-12-08'de yayınlandı)
 2. Döşemelik kumaş seçimi: dayanıklılık, doku ve bakım
 3. Jaluzi perde: ahşap ve alüminyum farkı, hangi odaya uygun
 4. Çocuk odası için perde ve duvar kağıdı seçimi
