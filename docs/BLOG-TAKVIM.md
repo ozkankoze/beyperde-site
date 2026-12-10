@@ -35,7 +35,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | 2026-12-08 | Kaldırıldı (tekstil duvar kağıdı satılmıyor) | tekstil-duvar-kagidi-nedir | Tekstil duvar kağıdı nedir? |
 | ✅ 2026-12-08 | Hazır | kornis-mi-ray-mi | Korniş mi ray mı? Tavan rayı, duvar rayı ve rustik boru farkı (yedek konu 1) — *korniş mi ray mı* |
 | ✅ 2026-12-09 | Hazır | perde-nasil-yikanir | Perde nasıl yıkanır? Tül, fon ve stor için bakım rehberi — *perde yıkama* |
-| 2026-12-10 | Hazır | villa-perde-secimi | Villa ve lüks konutlar için perde seçimi |
+| ✅ 2026-12-10 | Hazır | villa-perde-secimi | Villa ve lüks konutlar için perde seçimi |
 
 ## Yedek konular (takvim bitince sırayla)
 
