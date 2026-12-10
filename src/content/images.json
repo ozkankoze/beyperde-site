@@ -491,6 +491,164 @@
 1600
 ]
 },
+"projeler/beykasri-konaklari-mb-evi/cizgili-detay.webp": {
+"avg": [
+121,
+114,
+102
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/cizgili-fon.webp": {
+"avg": [
+137,
+133,
+124
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/cizgili-tul.webp": {
+"avg": [
+149,
+151,
+148
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/desenli-fon.webp": {
+"avg": [
+144,
+141,
+132
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/pile-ray.webp": {
+"avg": [
+112,
+103,
+89
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/pile-tavan.webp": {
+"avg": [
+125,
+118,
+105
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/pile-tul.webp": {
+"avg": [
+152,
+149,
+140
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/renso-top.webp": {
+"avg": [
+130,
+124,
+116
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/salon.webp": {
+"avg": [
+155,
+144,
+125
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykasri-konaklari-mb-evi/video-kapak.webp": {
+"avg": [
+173,
+170,
+163
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
 "projeler/birbahce/banyo-jaluzi.webp": {
 "avg": [
 109,
@@ -682,11 +840,299 @@
 1200
 ]
 },
+"projeler/greenland-villalari-ae-evi/bukle-dalga.webp": {
+"avg": [
+124,
+118,
+112
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/cati-odasi.webp": {
+"avg": [
+173,
+180,
+184
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/cati-yuksek.webp": {
+"avg": [
+155,
+152,
+143
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/fon-rustik.webp": {
+"avg": [
+135,
+129,
+109
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/havuz-tul.webp": {
+"avg": [
+137,
+157,
+152
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/kemer-yuksek.webp": {
+"avg": [
+139,
+134,
+122
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/kemerli-pencere.webp": {
+"avg": [
+178,
+174,
+164
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/merdiven.webp": {
+"avg": [
+146,
+149,
+128
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/oda-tul.webp": {
+"avg": [
+148,
+144,
+137
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/puskul-renso.webp": {
+"avg": [
+166,
+163,
+144
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/salon-tul-puskul.webp": {
+"avg": [
+159,
+157,
+143
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/salon-tul.webp": {
+"avg": [
+136,
+133,
+123
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/tul-fon-doku.webp": {
+"avg": [
+153,
+145,
+131
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/tul-kolon.webp": {
+"avg": [
+106,
+120,
+116
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-ae-evi/yatak-odasi.webp": {
+"avg": [
+185,
+183,
+170
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/adacayi-dalga.webp": {
+"avg": [
+147,
+139,
+118
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/banyo.webp": {
+"avg": [
+170,
+156,
+149
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
 "projeler/greenland-villalari-bgc-evi/cift-rustik.webp": {
 "avg": [
 158,
 150,
 133
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/cocuk-odasi.webp": {
+"avg": [
+162,
+154,
+141
 ],
 "h": 2400,
 "w": 1800,
@@ -751,6 +1197,100 @@
 124,
 105,
 81
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/mutfak-katlamali-yan.webp": {
+"avg": [
+152,
+146,
+131
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/mutfak-katlamali.webp": {
+"avg": [
+194,
+187,
+168
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/salon.webp": {
+"avg": [
+157,
+153,
+137
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/video-kapak.webp": {
+"avg": [
+139,
+128,
+100
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
+"projeler/greenland-villalari-bgc-evi/yatak-kemerli.webp": {
+"avg": [
+181,
+173,
+161
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/yemek.webp": {
+"avg": [
+158,
+157,
+148
 ],
 "h": 2400,
 "w": 1800,
@@ -952,6 +1492,164 @@
 720,
 960,
 1497
+]
+},
+"projeler/omerli-kasaba-bg-evi/bahce-kapisi.webp": {
+"avg": [
+157,
+137,
+107
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/file-tul-yakin.webp": {
+"avg": [
+150,
+152,
+146
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/mutfak-capraz-tul.webp": {
+"avg": [
+159,
+156,
+142
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/mutfak-yemek.webp": {
+"avg": [
+134,
+127,
+115
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/salon-genis.webp": {
+"avg": [
+129,
+106,
+86
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/salon-stor-tul.webp": {
+"avg": [
+145,
+119,
+101
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/somine-odasi.webp": {
+"avg": [
+148,
+136,
+118
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/tul-stor-renso.webp": {
+"avg": [
+188,
+182,
+171
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/tul-yaprak-renso.webp": {
+"avg": [
+163,
+158,
+147
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-kasaba-bg-evi/video-kapak.webp": {
+"avg": [
+138,
+117,
+90
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
 ]
 },
 "projeler/ormankoy/koltuk-pencere.webp": {
@@ -1524,6 +2222,148 @@
 720,
 960,
 1500
+]
+},
+"projeler/sile-balibey-he-evi/dalga-fon-yakin.webp": {
+"avg": [
+163,
+152,
+132
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/dalga-rustik.webp": {
+"avg": [
+130,
+124,
+113
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/file-tul-rustik.webp": {
+"avg": [
+139,
+139,
+137
+],
+"h": 1600,
+"w": 1200,
+"widths": [
+240,
+480,
+720,
+960,
+1200
+]
+},
+"projeler/sile-balibey-he-evi/jaluzi-yakin.webp": {
+"avg": [
+154,
+152,
+144
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/mutfak-genel.webp": {
+"avg": [
+155,
+140,
+106
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/mutfak-jaluzi.webp": {
+"avg": [
+143,
+137,
+119
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/salon-somine.webp": {
+"avg": [
+131,
+126,
+113
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/tul-fon.webp": {
+"avg": [
+142,
+137,
+127
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-balibey-he-evi/video-kapak.webp": {
+"avg": [
+170,
+170,
+160
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
 ]
 },
 "projeler/suadiye/jaluzi-bahce.webp": {

@@ -428,28 +428,47 @@ SURAT = {
 }
 
 GREENLAND = {
-    'slug': 'greenland-villalari-bgc-evi', 'short': 'Greenland',
-    'hero': 'projeler/greenland-villalari-bgc-evi/merdiven',
-    'products': ['fon-perde', 'rustik-perde', 'perde-aksesuarlari'],
+    'slug': 'greenland-villalari-bgc-evi', 'short': 'Greenland B.G.Ç',
+    'hero': 'projeler/greenland-villalari-bgc-evi/salon',
+    'products': ['tul-perde', 'fon-perde', 'katlamali-perde', 'plicell-perde', 'rustik-perde', 'perde-aksesuarlari'],
     'location': T2('Greenland Villaları, İstanbul', 'Greenland Villas, Istanbul'),
     'h1': T2('Greenland Villaları B.G.Ç Evi', 'Greenland Villas – B.G.Ç Home'),
-    'title_tail': T2('Dalga Fon Perde ve Rustik', 'Wave Curtains and Rods'),
-    'lead': T2('Tavandan yere dalga dikişli fon perdeler, çift rustik ve merdiven boşluğunda keten görünümlü fon.',
-               'Ceiling-to-floor wave curtains, a double rod, and a linen-look curtain in the stairwell.'),
-    'h2': T2('Düzenli dalgalar, sade bir bütün', 'Even waves, one calm whole'),
-    'intro': T2('Bu villada perdeleri dalga (wave) dikişle hazırladık: kumaş, rayın ya da rustiğin altında eşit aralıklı, yumuşak dalgalar halinde iner ve açıkken de kapalıyken de aynı düzenli görünümü korur. '
-                'Yüksek tavanlı odada perdeyi tavana yakın taşıyıcıya astık; mermer kaplama ve çıtalı duvarın yanında perde, odanın sakin rengini tamamlıyor. '
-                'Bir başka odada çift kollu rustik kullandık, uçlarda sade top başlıklar var. Merdiven boşluğundaki uzun pencerede ise siyah rustik, keten görünümlü fon ve yaprak formlu metal rensolar bir arada.',
-                'In this villa we made the curtains with wave heading: the fabric falls in soft, evenly spaced waves below the track or rod and keeps the same tidy look open or closed. '
-                'In the high-ceilinged room the curtain hangs from a track close to the ceiling, beside the marble cladding and slatted wall. '
-                'Another room has a double rod with simple ball finials, and the tall stairwell window pairs a black rod, a linen-look curtain and leaf-shaped metal holdbacks.'),
+    'title_tail': T2('Dalga Fon Perde, Tül ve Rustik', 'Wave Curtains, Sheers and Rods'),
+    'lead': T2('Salon ve yemek alanında tül ile gri fon, odalarda dalga dikişli fon perdeler, mutfakta katlamalı perde ve merdiven boşluğunda siyah rustik.',
+               'Sheers and grey drapes in the living and dining areas, wave curtains in the rooms, a Roman blind in the kitchen and a black rod in the stairwell.'),
+    'h2': T2('Bir villanın tüm odaları', 'Every room of a villa'),
+    'intro': T2('Bu villada salondan çocuk odasına kadar bütün pencereleri yaptık. Salon ve yemek alanında tavandaki ışıklı nişe gömülü raylara tül ve gri fon astık. '
+                'Yatak odalarında perdeleri dalga (wave) dikişle hazırladık: kumaş, rayın ya da rustiğin altında eşit aralıklı, yumuşak dalgalar halinde iner ve açıkken de kapalıyken de aynı düzenli görünümü korur. '
+                'Mutfakta siyah şeritli katlamalı perde, banyoda kumaş bağlı fon ile plicell, merdiven boşluğundaki uzun pencerede ise siyah rustik, keten görünümlü fon ve yaprak formlu metal rensolar var. Aşağıdaki videoda evi gezebilirsiniz.',
+                'We did every window in this villa, from the living room to the children\'s room. In the living and dining areas sheers and grey drapes hang from tracks recessed into the lit ceiling niche. '
+                'The bedroom curtains have wave heading: the fabric falls in soft, evenly spaced waves below the track or rod and keeps the same tidy look open or closed. '
+                'The kitchen has a Roman blind with black borders, the bathroom a drape with fabric tiebacks over a pleated blind, and the tall stairwell window a black rod, a linen-look curtain and leaf-shaped metal holdbacks. The video below walks through the house.'),
+    'video': {'src': '/video/projeler/greenland.mp4', 'poster': 'projeler/greenland-villalari-bgc-evi/video-kapak',
+              'h': T2('Evden görüntüler', 'Around the house'),
+              'p': T2('Merdiven boşluğu, dalga perdeler ve kış bahçesindeki tül.', 'The stairwell, the wave curtains and the sheer in the winter garden.')},
     'groups': [
+        {'h': T2('Salon ve yemek alanı', 'Living and dining'),
+         'p': T2('Tavandaki ışıklı nişe gömülü rayda boydan boya tül ve gri fon.', 'Full-height sheers and grey drapes on tracks recessed into the lit ceiling niche.'),
+         'items': [
+             ('salon', T2('Salonda tül ve gri fon perde', 'Sheer and grey drape in the living room')),
+             ('yemek', T2('Yemek alanında tavandan tül ve fon', 'Ceiling-hung sheer and drape in the dining area')),
+         ]},
         {'h': T2('Dalga dikişli fon perdeler', 'Wave-heading curtains'),
          'p': T2('Eşit aralıklı dalgalar; tavana yakın taşıyıcı ve çift rustik.', 'Evenly spaced waves, on a near-ceiling track and on a double rod.'),
          'items': [
              ('dalga-genis', T2('Çift rustikte dalga dikişli fon perde', 'Wave curtains on a double rod')),
+             ('adacayi-dalga', T2('Beşik tavanlı odada adaçayı yeşili dalga perde', 'Sage wave curtain under a gabled ceiling')),
+             ('yatak-kemerli', T2('Kemerli pencerede tül ve dalga fon', 'Sheer and wave drape at an arched window')),
              ('dalga-mermer', T2('Mermer ve çıtalı duvarın yanında tavandan dalga perde', 'Ceiling-hung wave curtain beside marble and slatted wall')),
              ('dalga-yakin', T2('Dalga kıvrımlarının yakından görünümü', 'Close-up of the waves')),
+         ]},
+        {'h': T2('Mutfak, banyo ve çocuk odası', 'Kitchen, bathroom and children\'s room'),
+         'p': T2('Siyah şeritli katlamalı perde, banyoda fon ile plicell, çocuk odasında tül ve fon.', 'A black-bordered Roman blind, a drape over a pleated blind in the bathroom, and sheer and drape in the children\'s room.'),
+         'items': [
+             ('mutfak-katlamali', T2('Mutfakta siyah şeritli katlamalı perde', 'Roman blind with black borders in the kitchen')),
+             ('mutfak-katlamali-yan', T2('Katlamalı perdenin yandan görünümü', 'The Roman blind from the side')),
+             ('banyo', T2('Banyoda kumaş bağlı fon ve plicell', 'Drape with fabric tiebacks over a pleated blind')),
+             ('cocuk-odasi', T2('Çocuk odasında tül ve fon', 'Sheer and drape in the children\'s room')),
          ]},
         {'h': T2('Rustik ve renso detayları', 'Rods and holdbacks'),
          'p': T2('Top başlıklı çift rustik; merdiven boşluğunda siyah rustik ve yaprak formlu metal renso.', 'A double rod with ball finials; in the stairwell, a black rod and leaf-shaped metal holdbacks.'),
@@ -460,4 +479,173 @@ GREENLAND = {
     ],
 }
 
-PROJECTS = [GREENLAND, ORMANKOY, RAPSODI, YENIBOSNA, ALEMDAG, MODALEMDAG, BIRBAHCE, SUADIYE, MDOFIS, SURAT, AKCEKESE]
+MBEVI = {
+    'slug': 'beykasri-konaklari-mb-evi', 'short': 'Beykasrı',
+    'hero': 'projeler/beykasri-konaklari-mb-evi/salon',
+    'products': ['tul-perde', 'fon-perde', 'pile-cesitleri', 'rensolar'],
+    'location': T2('Beykasrı Konakları, Kavaklı, Beylikdüzü, İstanbul', 'Beykasrı Konakları, Kavaklı, Beylikdüzü, Istanbul'),
+    'h1': T2('Beylikdüzü Kavaklı Beykasrı Konakları M.B Evi', 'Beykasrı Konakları, Beylikdüzü – M.B Home'),
+    'title_tail': T2('Pileli Fon Perde ve Tül', 'Pleated Drapes and Sheers'),
+    'lead': T2('Tavana gömülü raylarda boydan boya tül, pileli fon perdeler, çizgili ve desenli dokuma fonlar, top başlıklı rensolar.',
+               'Full-height sheers on recessed ceiling tracks, pleated drapes, striped and patterned woven drapes and ball-end holdbacks.'),
+    'h2': T2('Işıklı bir dairede yumuşak dokular', 'Soft textures in a bright flat'),
+    'intro': T2('Bu dairenin pencereleri geniş ve gün boyu ışık alıyor. Tavana gömülü raylarda içte boydan boya tül, önde pileli fon perde kullandık; fonun pileleri raydan itibaren düzenli aralıklarla iniyor. '
+                'Odalarda farklı dokular seçtik: bir odada gri zemin üzerinde krem şeritli fon, salonda desenli dokuma fon. Fonları top başlıklı beyaz rensolarla topladık. Videoda odaları görebilirsiniz.',
+                'The windows in this flat are wide and get light all day. On recessed ceiling tracks we hung full-height sheers behind pleated drapes whose folds drop evenly from the track. '
+                'Each room has its own texture: a grey drape with cream stripes in one, a patterned woven drape in the living room. The drapes are gathered with white ball-end holdbacks. The video shows the rooms.'),
+    'video': {'src': '/video/projeler/beykasri-mb.mp4', 'poster': 'projeler/beykasri-konaklari-mb-evi/video-kapak',
+              'h': T2('Odalar', 'The rooms'), 'p': T2('Tül, çizgili fon ve pile detayları.', 'Sheers, striped drapes and pleat details.')},
+    'groups': [
+        {'h': T2('Salon', 'Living room'),
+         'p': T2('Tavana gömülü rayda boydan boya tül ve desenli dokuma fon.', 'Full-height sheer and a patterned woven drape on a recessed track.'),
+         'items': [
+             ('salon', T2('Salonda tül ve rensoyla toplanmış fon', 'Sheer and a gathered drape in the living room')),
+             ('desenli-fon', T2('Desenli dokuma fonun pileleri', 'The pleats of the patterned drape')),
+             ('renso-top', T2('Top başlıklı beyaz renso', 'White ball-end holdback')),
+         ]},
+        {'h': T2('Çizgili fon perde', 'Striped drape'),
+         'p': T2('Gri zemin üzerinde krem şeritler; arkada keten görünümlü tül.', 'Cream stripes on grey, with a linen-look sheer behind.'),
+         'items': [
+             ('cizgili-tul', T2('Balkon kapısında tül ve çizgili fon', 'Sheer and striped drape at the balcony door')),
+             ('cizgili-fon', T2('Yere kadar inen çizgili fon', 'The striped drape to the floor')),
+             ('cizgili-detay', T2('Şerit detayı yakından', 'Close-up of the stripes')),
+         ]},
+        {'h': T2('Pile detayları', 'Pleat details'),
+         'p': T2('Tavana gömülü raydan düzenli aralıklarla inen pileler.', 'Pleats dropping evenly from the recessed track.'),
+         'items': [
+             ('pile-tavan', T2('Tavan rayında pileli fon', 'Pleated drape on the ceiling track')),
+             ('pile-ray', T2('Pilelerin raydan görünümü', 'The pleats from below the track')),
+             ('pile-tul', T2('Tül ve pileli fon birlikte', 'Sheer and pleated drape together')),
+         ]},
+    ],
+}
+
+SILE = {
+    'slug': 'sile-balibey-he-evi', 'short': 'Şile',
+    'hero': 'projeler/sile-balibey-he-evi/salon-somine',
+    'products': ['tul-perde', 'fon-perde', 'jaluzi-perde', 'rustik-perde'],
+    'location': T2('Balibey, Şile, İstanbul', 'Balibey, Şile, Istanbul'),
+    'h1': T2('Şile Balibey H.E Evi', 'Şile Balibey – H.E Home'),
+    'title_tail': T2('Dalga Tül, Fon ve Jaluzi', 'Wave Sheers, Drapes and Blinds'),
+    'lead': T2('Salonda dalga dikişli tül ve keten dokulu fon, file dokulu tül, mutfakta beyaz jaluzi.',
+               'Wave-heading sheers and linen-texture drapes in the living room, a mesh sheer, and white Venetian blinds in the kitchen.'),
+    'h2': T2('Şömineli salonda sade bir düzen', 'A calm set-up around the fireplace'),
+    'intro': T2('Salonda şöminenin iki yanındaki pencerelerde tül ve fonu aynı rustiğe astık; ikisi de dalga (wave) dikişli, bu yüzden açıkken de kapalıyken de eşit aralıklı kıvrımlarla iniyor. '
+                'Fon için hafif parıltılı, keten dokulu bir kumaş seçtik; başka bir pencerede file dokulu tül, oymalı top başlıklı rustikte duruyor. '
+                'Açık mutfakta tezgâh arkasındaki pencereye beyaz jaluzi taktık, yemek alanının kapısında ise yine tül var. Videoda salonu ve mutfağı görebilirsiniz.',
+                'In the living room the windows either side of the fireplace carry sheer and drape on the same rod, both with wave heading, so they fall in evenly spaced folds open or closed. '
+                'The drape is a linen-texture fabric with a soft sheen; another window has a mesh sheer on a rod with carved ball finials. '
+                'In the open kitchen the window behind the worktop has a white Venetian blind and the dining-area door a sheer. The video shows the living room and kitchen.'),
+    'video': {'src': '/video/projeler/sile-balibey-he.mp4', 'poster': 'projeler/sile-balibey-he-evi/video-kapak',
+              'h': T2('Salon ve mutfak', 'Living room and kitchen'), 'p': T2('Dalga tül, fon ve jaluzi.', 'Wave sheers, drapes and blinds.')},
+    'groups': [
+        {'h': T2('Salon', 'Living room'),
+         'p': T2('Şöminenin iki yanında dalga dikişli tül ve fon.', 'Wave-heading sheers and drapes either side of the fireplace.'),
+         'items': [
+             ('salon-somine', T2('Şöminenin iki yanında tül ve fon', 'Sheers and drapes either side of the fireplace')),
+             ('tul-fon', T2('Rustikte dalga dikişli tül ve fon', 'Wave-heading sheer and drape on one rod')),
+             ('dalga-fon-yakin', T2('Keten dokulu fonun dalgaları', 'Waves of the linen-texture drape')),
+             ('dalga-rustik', T2('Rustik ve dalga dikiş', 'Rod and wave heading')),
+             ('file-tul-rustik', T2('Oymalı top başlıklı rustikte file tül', 'Mesh sheer on a rod with carved finials')),
+         ]},
+        {'h': T2('Mutfak', 'Kitchen'),
+         'p': T2('Tezgâh penceresinde beyaz jaluzi, yemek alanında tül.', 'A white Venetian blind over the worktop and a sheer in the dining area.'),
+         'items': [
+             ('mutfak-genel', T2('Mutfakta jaluzi ve yemek alanında tül', 'Blind in the kitchen and sheer in the dining area')),
+             ('mutfak-jaluzi', T2('Tezgâh penceresinde beyaz jaluzi', 'White blind over the worktop')),
+             ('jaluzi-yakin', T2('Jaluzi kanatları yakından', 'Close-up of the slats')),
+         ]},
+    ],
+}
+
+OMERLI = {
+    'slug': 'omerli-kasaba-bg-evi', 'short': 'Ömerli',
+    'hero': 'projeler/omerli-kasaba-bg-evi/salon-stor-tul',
+    'products': ['stor-perde', 'tul-perde', 'rustik-perde', 'rensolar'],
+    'location': T2('Kasaba, Ömerli, Çekmeköy, İstanbul', 'Kasaba, Ömerli, Çekmeköy, Istanbul'),
+    'h1': T2('Ömerli Kasaba B.G Evi', 'Ömerli Kasaba – B.G Home'),
+    'title_tail': T2('Stor, Tül ve Renso', 'Roller Blinds, Sheers and Holdbacks'),
+    'lead': T2('Bahçe kapılarında kutulu stor ve tül, mutfakta çapraz toplanmış file tül, oturma odasında yaprak formlu renso.',
+               'Boxed roller blinds and sheers on the garden doors, crossed mesh sheers in the kitchen and leaf-shaped holdbacks in the sitting room.'),
+    'h2': T2('Bahçeye açılan geniş bir ev', 'A house that opens onto the garden'),
+    'intro': T2('Kirişli tavanlı salonun bahçeye açılan kapılarında, üstteki kutunun içine gizlenen storlar ve yanlarda yere kadar inen tüller var; stor gün ışığını ayarlıyor, tül yumuşak bir çerçeve veriyor. '
+                'Mutfakta file dokulu tülü çapraz toplayarak pencereyi açık bıraktık. Oturma odasında tüller, kanal başlıklı rustiklerde duruyor ve yaprak formlu metal rensolarla yana toplanıyor. Videoda evi gezebilirsiniz.',
+                'On the garden doors of the beamed living room, roller blinds hide in boxes above and sheers fall to the floor at the sides: the blind controls the daylight, the sheer softens the frame. '
+                'In the kitchen the mesh sheer is gathered diagonally to keep the window clear. In the sitting room the sheers hang from fluted rods and are held back with leaf-shaped metal holdbacks. The video walks through the house.'),
+    'video': {'src': '/video/projeler/omerli-kasaba-bg.mp4', 'poster': 'projeler/omerli-kasaba-bg-evi/video-kapak',
+              'h': T2('Evden görüntüler', 'Around the house'), 'p': T2('Salon, mutfak ve odalar.', 'Living room, kitchen and rooms.')},
+    'groups': [
+        {'h': T2('Salon ve bahçe kapıları', 'Living room and garden doors'),
+         'p': T2('Kutulu stor ve yere kadar tül.', 'Boxed roller blinds and floor-length sheers.'),
+         'items': [
+             ('salon-stor-tul', T2('Bahçe kapılarında stor ve tül', 'Roller blinds and sheers on the garden doors')),
+             ('salon-genis', T2('Kirişli tavanlı salonun genel görünümü', 'The beamed living room')),
+             ('bahce-kapisi', T2('Bahçe kapısında stor ve tül', 'Roller blind and sheer on a garden door')),
+         ]},
+        {'h': T2('Mutfak', 'Kitchen'),
+         'p': T2('File dokulu tül, kordonla çapraz toplanmış.', 'Mesh sheer gathered diagonally with a cord.'),
+         'items': [
+             ('mutfak-capraz-tul', T2('Mutfak penceresinde çapraz tül ve stor', 'Crossed sheer and roller blind at the kitchen window')),
+             ('mutfak-yemek', T2('Yemek alanında tüller', 'Sheers in the dining area')),
+             ('file-tul-yakin', T2('File tülün dokusu', 'Texture of the mesh sheer')),
+         ]},
+        {'h': T2('Oturma odası', 'Sitting room'),
+         'p': T2('Kanal başlıklı rustikte tül, yaprak formlu metal renso.', 'Sheers on fluted rods with leaf-shaped metal holdbacks.'),
+         'items': [
+             ('somine-odasi', T2('Şöminenin iki yanında tül ve renso', 'Sheers and holdbacks either side of the fireplace')),
+             ('tul-yaprak-renso', T2('Yaprak formlu rensoyla toplanmış tül', 'Sheer gathered with a leaf-shaped holdback')),
+             ('tul-stor-renso', T2('Tül, stor ve renso bir arada', 'Sheer, roller blind and holdback together')),
+         ]},
+    ],
+}
+
+GREENLANDAE = {
+    'slug': 'greenland-villalari-ae-evi', 'short': 'Greenland A.E',
+    'hero': 'projeler/greenland-villalari-ae-evi/salon-tul',
+    'products': ['tul-perde', 'fon-perde', 'rustik-perde', 'rensolar'],
+    'location': T2('Greenland Villaları, İstanbul', 'Greenland Villas, Istanbul'),
+    'h1': T2('Greenland Villaları A.E Evi', 'Greenland Villas – A.E Home'),
+    'title_tail': T2('Tül, Dokulu Fon ve Rustik', 'Sheers, Textured Drapes and Rods'),
+    'lead': T2('Salonun boydan boya camlarında dalga tül, beşik tavanlı odalarda tül ve dokulu fon, kemerli pencerede bukle fon, püsküllü kordonla toplanmış tül ve merdivende büzgülü fon.',
+               'Sheers and textured drapes under gabled ceilings, a bouclé drape at an arched window, a sheer gathered with a tasselled cord and a gathered drape in the stairwell.'),
+    'h2': T2('Yüksek tavanlara uzun perdeler', 'Long curtains for tall rooms'),
+    'intro': T2('Villanın çatı katındaki odalar beşik tavanlı ve pencereler yüksek. Bu odalarda tül ve fonu çift kanallı koyu rustiklere astık; fon için iri dokulu, keten görünümlü bir kumaş seçtik ve dalga dikişle düzenli kıvrımlar verdik. '
+                'Kemerli pencereli odada tülün yanında bukle dokulu kahve bir fon var. Salonda tül, püsküllü kordonla çapraz toplanıyor; merdiven boşluğunda ise uzun fon, gümüş rengi süslü rustikte büzgülü başlıkla duruyor ve rensolarla iki yana açılıyor.',
+                'The top-floor rooms have gabled ceilings and tall windows. Here sheers and drapes hang from dark double rods; the drapes are a coarse, linen-look weave with wave heading for even folds. '
+                'The room with the arched window pairs the sheer with a brown bouclé drape. In the living room a sheer is gathered diagonally with a tasselled cord, and in the stairwell a long drape with a gathered heading hangs from an ornate silver rod and is held back on both sides.'),
+    'groups': [
+        {'h': T2('Salon ve havuz cephesi', 'Living room and pool side'),
+         'p': T2('Boydan boya camlarda tavana yakın raydan inen dalga dikişli tül.', 'Wave-heading sheers from a near-ceiling track across the full-height glazing.'),
+         'items': [
+             ('salon-tul', T2('Salonun üç cephesinde boydan boya tül', 'Full-height sheers on three sides of the living room')),
+             ('havuz-tul', T2('Havuz ve orman manzarasının önünde tül', 'Sheer in front of the pool and forest view')),
+             ('tul-kolon', T2('Tülün dokusu ve dış cephe', 'Sheer texture against the façade')),
+             ('oda-tul', T2('Tavan nişinden inen tül', 'Sheer falling from the ceiling recess')),
+         ]},
+        {'h': T2('Çatı katı odaları', 'Top-floor rooms'),
+         'p': T2('Beşik tavanlı odalarda çift kanallı rustikte tül ve dokulu fon.', 'Sheer and textured drape on double rods under gabled ceilings.'),
+         'items': [
+             ('cati-odasi', T2('Beşik tavanlı odada tül ve fon', 'Sheer and drape under a gabled ceiling')),
+             ('cati-yuksek', T2('Yüksek tavana uzanan perde', 'Curtains reaching up to the tall ceiling')),
+             ('yatak-odasi', T2('Rustikte dalga dikişli fon ve tül', 'Wave drape and sheer on the rod')),
+             ('fon-rustik', T2('Fonun dokusu ve rustik başlığı', 'Drape texture and rod finial')),
+             ('bukle-dalga', T2('Beşik tavan altında bukle dokulu dalga fon', 'Bouclé wave drape under the gabled ceiling')),
+         ]},
+        {'h': T2('Kemerli pencere ve bukle fon', 'Arched window and bouclé drape'),
+         'p': T2('Tülün yanında kahve tonlarında bukle dokulu fon.', 'A brown bouclé drape beside the sheer.'),
+         'items': [
+             ('kemerli-pencere', T2('Kemerli pencerede tül ve bukle fon', 'Sheer and bouclé drape at the arched window')),
+             ('kemer-yuksek', T2('Yüksek kemerli pencerede tül ve fon', 'Sheer and drape at the tall arched window')),
+             ('tul-fon-doku', T2('Tül ve bukle fon yakından', 'Sheer and bouclé drape close up')),
+         ]},
+        {'h': T2('Salon ve merdiven', 'Living room and stairwell'),
+         'p': T2('Püsküllü kordonla toplanmış tül; merdivende büzgülü fon ve süslü rustik.', 'A sheer gathered with a tasselled cord; a gathered drape on an ornate rod in the stairwell.'),
+         'items': [
+             ('salon-tul-puskul', T2('Salonda püsküllü kordonla toplanmış tül', 'Sheer gathered with a tasselled cord')),
+             ('puskul-renso', T2('Püsküllü renso yakından', 'The tassel holdback close up')),
+             ('merdiven', T2('Merdiven boşluğunda büzgülü fon ve renso', 'Gathered drape and holdbacks in the stairwell')),
+         ]},
+    ],
+}
+
+PROJECTS = [MBEVI, GREENLAND, GREENLANDAE, SILE, OMERLI, ORMANKOY, RAPSODI, YENIBOSNA, ALEMDAG, MODALEMDAG, BIRBAHCE, SUADIYE, MDOFIS, SURAT, AKCEKESE]
