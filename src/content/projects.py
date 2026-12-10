@@ -427,4 +427,37 @@ SURAT = {
     ],
 }
 
-PROJECTS = [ORMANKOY, RAPSODI, YENIBOSNA, ALEMDAG, MODALEMDAG, BIRBAHCE, SUADIYE, MDOFIS, SURAT, AKCEKESE]
+GREENLAND = {
+    'slug': 'greenland-villalari-bgc-evi', 'short': 'Greenland',
+    'hero': 'projeler/greenland-villalari-bgc-evi/merdiven',
+    'products': ['fon-perde', 'rustik-perde', 'perde-aksesuarlari'],
+    'location': T2('Greenland Villaları, İstanbul', 'Greenland Villas, Istanbul'),
+    'h1': T2('Greenland Villaları B.G.Ç Evi', 'Greenland Villas – B.G.Ç Home'),
+    'title_tail': T2('Dalga Fon Perde ve Rustik', 'Wave Curtains and Rods'),
+    'lead': T2('Tavandan yere dalga dikişli fon perdeler, çift rustik ve merdiven boşluğunda keten görünümlü fon.',
+               'Ceiling-to-floor wave curtains, a double rod, and a linen-look curtain in the stairwell.'),
+    'h2': T2('Düzenli dalgalar, sade bir bütün', 'Even waves, one calm whole'),
+    'intro': T2('Bu villada perdeleri dalga (wave) dikişle hazırladık: kumaş, rayın ya da rustiğin altında eşit aralıklı, yumuşak dalgalar halinde iner ve açıkken de kapalıyken de aynı düzenli görünümü korur. '
+                'Yüksek tavanlı odada perdeyi tavana yakın taşıyıcıya astık; mermer kaplama ve çıtalı duvarın yanında perde, odanın sakin rengini tamamlıyor. '
+                'Bir başka odada çift kollu rustik kullandık, uçlarda sade top başlıklar var. Merdiven boşluğundaki uzun pencerede ise siyah rustik, keten görünümlü fon ve yaprak formlu metal rensolar bir arada.',
+                'In this villa we made the curtains with wave heading: the fabric falls in soft, evenly spaced waves below the track or rod and keeps the same tidy look open or closed. '
+                'In the high-ceilinged room the curtain hangs from a track close to the ceiling, beside the marble cladding and slatted wall. '
+                'Another room has a double rod with simple ball finials, and the tall stairwell window pairs a black rod, a linen-look curtain and leaf-shaped metal holdbacks.'),
+    'groups': [
+        {'h': T2('Dalga dikişli fon perdeler', 'Wave-heading curtains'),
+         'p': T2('Eşit aralıklı dalgalar; tavana yakın taşıyıcı ve çift rustik.', 'Evenly spaced waves, on a near-ceiling track and on a double rod.'),
+         'items': [
+             ('dalga-genis', T2('Çift rustikte dalga dikişli fon perde', 'Wave curtains on a double rod')),
+             ('dalga-mermer', T2('Mermer ve çıtalı duvarın yanında tavandan dalga perde', 'Ceiling-hung wave curtain beside marble and slatted wall')),
+             ('dalga-yakin', T2('Dalga kıvrımlarının yakından görünümü', 'Close-up of the waves')),
+         ]},
+        {'h': T2('Rustik ve renso detayları', 'Rods and holdbacks'),
+         'p': T2('Top başlıklı çift rustik; merdiven boşluğunda siyah rustik ve yaprak formlu metal renso.', 'A double rod with ball finials; in the stairwell, a black rod and leaf-shaped metal holdbacks.'),
+         'items': [
+             ('cift-rustik', T2('Top başlıklı çift rustik ve dalga dikiş', 'Double rod with ball finials and wave heading')),
+             ('merdiven', T2('Merdiven boşluğunda fon perde ve metal renso', 'Stairwell curtain with metal holdbacks')),
+         ]},
+    ],
+}
+
+PROJECTS = [GREENLAND, ORMANKOY, RAPSODI, YENIBOSNA, ALEMDAG, MODALEMDAG, BIRBAHCE, SUADIYE, MDOFIS, SURAT, AKCEKESE]

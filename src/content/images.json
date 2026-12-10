@@ -682,6 +682,86 @@
 1200
 ]
 },
+"projeler/greenland-villalari-bgc-evi/cift-rustik.webp": {
+"avg": [
+158,
+150,
+133
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/dalga-genis.webp": {
+"avg": [
+140,
+135,
+115
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/dalga-mermer.webp": {
+"avg": [
+166,
+158,
+134
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/dalga-yakin.webp": {
+"avg": [
+134,
+123,
+100
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/greenland-villalari-bgc-evi/merdiven.webp": {
+"avg": [
+124,
+105,
+81
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
 "projeler/md-ofis/calisma.webp": {
 "avg": [
 158,
