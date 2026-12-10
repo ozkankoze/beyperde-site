@@ -649,6 +649,180 @@
 720
 ]
 },
+"projeler/beykoz-fd-villa/ahsap-renso.webp": {
+"avg": [
+121,
+110,
+95
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/cocuk-odasi.webp": {
+"avg": [
+154,
+148,
+132
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/fon-ahsap-rustik.webp": {
+"avg": [
+97,
+77,
+59
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/fon-seramik-renso.webp": {
+"avg": [
+164,
+134,
+104
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/kose-pencere.webp": {
+"avg": [
+163,
+156,
+138
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/mutfak-farbela.webp": {
+"avg": [
+103,
+126,
+122
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/puskul-yakin.webp": {
+"avg": [
+151,
+141,
+129
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/puskullu-fon.webp": {
+"avg": [
+158,
+150,
+142
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/salon.webp": {
+"avg": [
+171,
+136,
+104
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/beykoz-fd-villa/video-kapak.webp": {
+"avg": [
+185,
+174,
+148
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
+"projeler/beykoz-fd-villa/yatak-fon-tul.webp": {
+"avg": [
+128,
+114,
+97
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
 "projeler/birbahce/banyo-jaluzi.webp": {
 "avg": [
 109,
@@ -838,6 +1012,102 @@
 720,
 960,
 1200
+]
+},
+"projeler/fy-evi/fon-renso.webp": {
+"avg": [
+156,
+152,
+142
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/fy-evi/fon-tul-renso.webp": {
+"avg": [
+150,
+148,
+137
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/fy-evi/mutfak-balkon.webp": {
+"avg": [
+131,
+132,
+127
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/fy-evi/renso-yakin.webp": {
+"avg": [
+140,
+139,
+135
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/fy-evi/salon.webp": {
+"avg": [
+164,
+162,
+150
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/fy-evi/yemek-tul.webp": {
+"avg": [
+155,
+153,
+142
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
 ]
 },
 "projeler/greenland-villalari-ae-evi/bukle-dalga.webp": {
@@ -1302,6 +1572,180 @@
 1600
 ]
 },
+"projeler/korupark-konaklari-pg-villa/cift-rustik.webp": {
+"avg": [
+144,
+135,
+126
+],
+"h": 2400,
+"w": 1350,
+"widths": [
+240,
+480,
+720,
+960,
+1350
+]
+},
+"projeler/korupark-konaklari-pg-villa/file-tul-capraz.webp": {
+"avg": [
+117,
+109,
+96
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/file-tul-kapi.webp": {
+"avg": [
+116,
+110,
+88
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/file-tul-puskul.webp": {
+"avg": [
+123,
+113,
+100
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/file-tul-yakin.webp": {
+"avg": [
+139,
+125,
+109
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/fon-doku.webp": {
+"avg": [
+148,
+111,
+88
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/fon-renso.webp": {
+"avg": [
+138,
+116,
+94
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/fon-tul.webp": {
+"avg": [
+131,
+117,
+105
+],
+"h": 2400,
+"w": 1350,
+"widths": [
+240,
+480,
+720,
+960,
+1350
+]
+},
+"projeler/korupark-konaklari-pg-villa/salon-gece.webp": {
+"avg": [
+96,
+97,
+116
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/salon.webp": {
+"avg": [
+136,
+123,
+104
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/korupark-konaklari-pg-villa/video-kapak.webp": {
+"avg": [
+143,
+130,
+113
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
 "projeler/md-ofis/calisma.webp": {
 "avg": [
 158,
@@ -1643,6 +2087,132 @@
 138,
 117,
 90
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
+"projeler/ormankoy-ao-evi/dis-cephe.webp": {
+"avg": [
+110,
+124,
+122
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/fon-kose.webp": {
+"avg": [
+122,
+121,
+111
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/fon-ray.webp": {
+"avg": [
+112,
+111,
+109
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/fon-tul-doku.webp": {
+"avg": [
+146,
+144,
+136
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/pencere-fon.webp": {
+"avg": [
+191,
+192,
+185
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/salon-tul-fon.webp": {
+"avg": [
+191,
+189,
+176
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/tul-genis.webp": {
+"avg": [
+141,
+142,
+140
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/ormankoy-ao-evi/video-kapak.webp": {
+"avg": [
+113,
+123,
+121
 ],
 "h": 1280,
 "w": 720,
@@ -2364,6 +2934,164 @@
 240,
 480,
 720
+]
+},
+"projeler/sile-fy-villa/kis-bahcesi-plicell.webp": {
+"avg": [
+150,
+154,
+148
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/merdiven-tul.webp": {
+"avg": [
+153,
+151,
+144
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/mutfak-tul-stor.webp": {
+"avg": [
+132,
+132,
+127
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/puskul-renso.webp": {
+"avg": [
+141,
+135,
+122
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/salon-capraz-tul.webp": {
+"avg": [
+159,
+166,
+166
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/salon-desenli-fon.webp": {
+"avg": [
+174,
+170,
+161
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/salon-siyah-fon.webp": {
+"avg": [
+134,
+132,
+124
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/video-kapak.webp": {
+"avg": [
+197,
+194,
+177
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
+"projeler/sile-fy-villa/yatak-sacakli-yan.webp": {
+"avg": [
+161,
+162,
+153
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/sile-fy-villa/yatak-sacakli.webp": {
+"avg": [
+176,
+176,
+166
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
 ]
 },
 "projeler/suadiye/jaluzi-bahce.webp": {
