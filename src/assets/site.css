@@ -297,7 +297,8 @@ body.locked{overflow:hidden}
 @media (max-width:860px){.pj-card{grid-template-columns:1fr}.pj-card .ph{aspect-ratio:4/3}}
 .pj-hero{position:relative;min-block-size:92svh;display:flex;align-items:flex-end;color:var(--cream);isolation:isolate;overflow:hidden}
 .pj-hero>picture>img,.pj-hero>img{position:absolute;inset:0;inline-size:100%;block-size:100%;object-fit:cover;z-index:-2}
-.pj-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,21,16,.55),rgba(28,21,16,0) 26%,rgba(28,21,16,.12) 50%,rgba(28,21,16,.86))}
+.pj-hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(28,21,16,.6),rgba(28,21,16,.28) 26%,rgba(28,21,16,.38) 50%,rgba(28,21,16,.9))}
+.pj-hero-in{text-shadow:0 1px 14px rgba(28,21,16,.35)}
 .pj-hero-in{inline-size:100%;padding-block:140px clamp(40px,6vw,80px);display:grid;gap:18px}
 .pj-hero .crumbs ol{color:var(--cream-dim)}
 .pj-hero .lead{color:var(--cream-dim)}
