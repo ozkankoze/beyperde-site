@@ -840,4 +840,69 @@ AOEVI = {
     ],
 }
 
-PROJECTS = [AOEVI, SILEFY, BEYKOZFD, PGVILLA, FYEVI, MBEVI, GREENLAND, GREENLANDAE, SILE, OMERLI, ORMANKOY, RAPSODI, YENIBOSNA, ALEMDAG, MODALEMDAG, BIRBAHCE, SUADIYE, MDOFIS, SURAT, AKCEKESE]
+CINARKOY = {
+    'slug': 'cinarkoy-av-evi', 'short': 'Çınarköy',
+    'hero': 'projeler/cinarkoy-av-evi/salon',
+    'products': ['tul-perde', 'fon-perde', 'blackout-perde'],
+    'location': T2('Çınarköy Evleri, İstanbul', 'Çınarköy Evleri, Istanbul'),
+    'h1': T2('Çınarköy Evleri A.V Evi', 'Çınarköy Evleri – A.V Home'),
+    'title_tail': T2('Pileli Fon, Tül ve Püsküllü Karartma', 'Pleated Drapes, Sheers and Tasselled Blackout'),
+    'lead': T2('Salonda antrasit pileli fon ve boydan tül, çocuk odasında püsküllü lacivert fon.',
+               'Charcoal pleated drapes and full-height sheers in the living room, and navy drapes with tassels in the children\'s room.'),
+    'h2': T2('Sade ve aydınlık bir daire', 'A calm, bright flat'),
+    'intro': T2('Salon ve oturma odasında tavana gömülü raylara önde antrasit, düzenli pileli fon, arkada boydan beyaz tül astık; tül gün ışığını yumuşatırken fon odaya derinlik veriyor. '
+                'Çocuk odasında ışığı iyi kesen lacivert fonun kenarına mavi ve krem püsküller diktik; arkada yine boydan tül var. Videoda çocuk odasını görebilirsiniz.',
+                'In the living and sitting rooms we hung charcoal drapes with even pleats in front and full-height white sheers behind on recessed ceiling tracks; the sheer softens the daylight while the drape gives the room depth. '
+                'In the children\'s room the navy drapes, which block the light well, are edged with blue and cream tassels, again with a full-height sheer behind. The video shows the children\'s room.'),
+    'video': {'src': '/video/projeler/cinarkoy-av.mp4', 'poster': 'projeler/cinarkoy-av-evi/video-kapak',
+              'h': T2('Çocuk odası', 'The children\'s room'), 'p': T2('Püsküllü lacivert fon ve tül.', 'Tasselled navy drapes and sheer.')},
+    'groups': [
+        {'h': T2('Salon ve oturma odası', 'Living and sitting room'),
+         'p': T2('Antrasit pileli fon ve boydan tül.', 'Charcoal pleated drapes and full-height sheer.'),
+         'items': [
+             ('salon', T2('Salonda pileli fon ve tül', 'Pleated drapes and sheer in the living room')),
+             ('salon-genis', T2('Salonun genel görünümü', 'The living room')),
+             ('oturma-odasi', T2('Oturma odasında fon ve tül', 'Drapes and sheer in the sitting room')),
+         ]},
+        {'h': T2('Çocuk odası', 'Children\'s room'),
+         'p': T2('Kenarı püsküllü lacivert fon.', 'Navy drapes edged with tassels.'),
+         'items': [
+             ('cocuk-odasi', T2('Çocuk odasında püsküllü lacivert fon ve tül', 'Tasselled navy drapes and sheer in the children\'s room')),
+         ]},
+    ],
+}
+
+OMERLIFY = {
+    'slug': 'omerli-fy-villa', 'short': 'Ömerli F.Y',
+    'hero': 'projeler/omerli-fy-villa/kis-bahcesi',
+    'products': ['stor-perde', 'plicell-perde', 'jaluzi-perde', 'tul-perde'],
+    'location': T2('Ömerli, Çekmeköy, İstanbul', 'Ömerli, Çekmeköy, Istanbul'),
+    'h1': T2('Ömerli F.Y Villa', 'Ömerli – F.Y Villa'),
+    'title_tail': T2('Kış Bahçesinde Stor, Plicell ve Jaluzi', 'Roller Blinds, Pleated Blinds and Venetians in the Winter Garden'),
+    'lead': T2('Cam tavanlı kış bahçesinde tavanda plicell, camlarda stor ve jaluzi; bahçeye bakan yemek alanında köşe stor, mutfakta boydan tül.',
+               'In the glass-roofed winter garden, pleated blinds on the roof and roller blinds and venetians on the glazing; corner roller blinds in the garden-facing dining area and full-height sheers in the kitchen.'),
+    'h2': T2('Camla çevrili alanlarda ışık kontrolü', 'Light control in glass rooms'),
+    'intro': T2('Bu villanın kış bahçesinin hem tavanı hem duvarları cam. Tavan camlarına plicell taktık; böylece yukarıdan gelen güneşi kesip odanın ısınmasını azaltıyor. Geniş cam duvarlarda ışığı süzen storlar, yan cephede ise kanat açısı ayarlanan jaluziler var. '
+                'Bahçeye açılan yemek alanında iki cepheyi köşeden birleşen, zincirli beyaz storlarla kapattık. Mutfak ve salonun cam kapılarında boydan tül kullandık. Videoda kış bahçesini ve mutfağı görebilirsiniz.',
+                'Both the roof and the walls of this villa\'s winter garden are glass. The roof panes have pleated blinds that cut the overhead sun and keep the room from heating up. The wide glass walls have light-filtering roller blinds and the side façade venetian blinds with adjustable slats. '
+                'In the garden-facing dining area, two sides are covered with white chain-operated roller blinds that meet at the corner. The glass doors of the kitchen and living room have full-height sheers. The video shows the winter garden and kitchen.'),
+    'video': {'src': '/video/projeler/omerli-fy.mp4', 'poster': 'projeler/omerli-fy-villa/video-kapak',
+              'h': T2('Kış bahçesi ve mutfak', 'Winter garden and kitchen'), 'p': T2('Plicell, stor, jaluzi ve tül.', 'Pleated blinds, roller blinds, venetians and sheers.')},
+    'groups': [
+        {'h': T2('Kış bahçesi', 'Winter garden'),
+         'p': T2('Cam tavanda plicell, camlarda stor ve jaluzi.', 'Pleated blinds on the glass roof, roller blinds and venetians on the walls.'),
+         'items': [
+             ('kis-bahcesi', T2('Cam tavanda plicell, duvarlarda stor ve jaluzi', 'Pleated roof blinds, roller blinds and venetians')),
+         ]},
+        {'h': T2('Bahçeye bakan yemek alanı', 'Garden-facing dining area'),
+         'p': T2('Köşede birleşen zincirli beyaz storlar.', 'White chain-operated roller blinds meeting at the corner.'),
+         'items': [
+             ('stor-kose', T2('Köşede birleşen storlar', 'Roller blinds meeting at the corner')),
+             ('stor-bahce', T2('Yarıya indirilmiş stor ve bahçe', 'Half-lowered roller blind and the garden')),
+             ('stor-zincir', T2('Stor zinciri ve ağırlığı', 'Roller blind chain and weight')),
+             ('stor-mekanizma', T2('Stor mekanizması yakından', 'The roller mechanism close up')),
+         ]},
+    ],
+}
+
+PROJECTS = [OMERLIFY, CINARKOY, AOEVI, SILEFY, BEYKOZFD, PGVILLA, FYEVI, MBEVI, GREENLAND, GREENLANDAE, SILE, OMERLI, ORMANKOY, RAPSODI, YENIBOSNA, ALEMDAG, MODALEMDAG, BIRBAHCE, SUADIYE, MDOFIS, SURAT, AKCEKESE]

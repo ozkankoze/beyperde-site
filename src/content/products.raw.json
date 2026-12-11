@@ -4017,12 +4017,18 @@
    "imgs": [
     "/urunler/motorlu-jaluzi/kumanda.jpg",
     "/urunler/motorlu-jaluzi/kanat-acisi.jpg",
-    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg"
+    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-genis.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-yakin.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-ip.jpg"
    ],
    "alts": {
     "/urunler/motorlu-jaluzi/kumanda.jpg": "Yüksek bir pencerede koyu renk metal kanatlı motorlu jaluzi, elde uzaktan kumanda",
     "/urunler/motorlu-jaluzi/kanat-acisi.jpg": "Motorlu jaluzinin açık kanatları arasından süzülen gün ışığı",
-    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg": "Çift yükseklikte bir pencerede koyu renk metal kanatlı motorlu jaluzi"
+    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg": "Çift yükseklikte bir pencerede koyu renk metal kanatlı motorlu jaluzi",
+    "/urunler/motorlu-jaluzi/eskitme-genis.jpg": "Geniş bir pencerenin tamamını kaplayan, eskitme dokulu altın-kahve kanatlı motorlu jaluzi",
+    "/urunler/motorlu-jaluzi/eskitme-yakin.jpg": "Eskitme dokulu kanatların yakından görünümü",
+    "/urunler/motorlu-jaluzi/eskitme-ip.jpg": "Motorlu jaluzinin kanatları ve taşıyıcı ipleri"
    }
   },
   "en": {
@@ -4057,12 +4063,18 @@
    "imgs": [
     "/urunler/motorlu-jaluzi/kumanda.jpg",
     "/urunler/motorlu-jaluzi/kanat-acisi.jpg",
-    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg"
+    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-genis.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-yakin.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-ip.jpg"
    ],
    "alts": {
     "/urunler/motorlu-jaluzi/kumanda.jpg": "Motorised venetian blind with dark metal slats on a tall window, remote control in hand",
     "/urunler/motorlu-jaluzi/kanat-acisi.jpg": "Daylight passing between the open slats of a motorised venetian blind",
-    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg": "Motorised venetian blind with dark metal slats on a double-height window"
+    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg": "Motorised venetian blind with dark metal slats on a double-height window",
+    "/urunler/motorlu-jaluzi/eskitme-genis.jpg": "Motorised venetian blind with distressed gold-brown slats covering a wide window",
+    "/urunler/motorlu-jaluzi/eskitme-yakin.jpg": "Close-up of the distressed-finish slats",
+    "/urunler/motorlu-jaluzi/eskitme-ip.jpg": "The slats and ladder cords of a motorised venetian blind"
    }
   },
   "ar": {
@@ -4097,12 +4109,18 @@
    "imgs": [
     "/urunler/motorlu-jaluzi/kumanda.jpg",
     "/urunler/motorlu-jaluzi/kanat-acisi.jpg",
-    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg"
+    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-genis.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-yakin.jpg",
+    "/urunler/motorlu-jaluzi/eskitme-ip.jpg"
    ],
    "alts": {
     "/urunler/motorlu-jaluzi/kumanda.jpg": "جالوزي كهربائي بشرائح معدنية داكنة على نافذة عالية، وجهاز التحكم في اليد",
     "/urunler/motorlu-jaluzi/kanat-acisi.jpg": "ضوء النهار يتسلل بين الشرائح المفتوحة لجالوزي كهربائي",
-    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg": "جالوزي كهربائي بشرائح معدنية داكنة على نافذة بارتفاع مزدوج"
+    "/urunler/motorlu-jaluzi/yuksek-pencere.jpg": "جالوزي كهربائي بشرائح معدنية داكنة على نافذة بارتفاع مزدوج",
+    "/urunler/motorlu-jaluzi/eskitme-genis.jpg": "جالوزي كهربائي بشرائح ذهبية بنية معتّقة تغطي نافذة عريضة",
+    "/urunler/motorlu-jaluzi/eskitme-yakin.jpg": "صورة قريبة للشرائح ذات اللمسة المعتّقة",
+    "/urunler/motorlu-jaluzi/eskitme-ip.jpg": "شرائح الجالوزي الكهربائي وحبال التعليق"
    }
   }
  }

@@ -114,6 +114,7 @@ SUB_MEDIA = {
 PROD_VIDEO = {
     'fon-perde': ('/video/urunler/fon-metal-tutucu.mp4', 'urunler/video/fon-metal-tutucu'),
     'perde-aksesuarlari': ('/video/urunler/dekoratif-alinlik.mp4', 'urunler/video/dekoratif-alinlik'),
+    'motorlu-jaluzi': ('/video/urunler/motorlu-jaluzi-kumanda.mp4', 'urunler/video/motorlu-jaluzi-kumanda'),
 }
 
 VIDEO_TXT = {'tr': 'Uygulamadan video', 'en': 'Video from the installation', 'ar': 'Video from the installation'}

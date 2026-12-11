@@ -870,6 +870,84 @@
 1600
 ]
 },
+"projeler/cinarkoy-av-evi/cocuk-odasi.webp": {
+"avg": [
+126,
+129,
+127
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/cinarkoy-av-evi/oturma-odasi.webp": {
+"avg": [
+164,
+165,
+160
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/cinarkoy-av-evi/salon-genis.webp": {
+"avg": [
+161,
+165,
+162
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/cinarkoy-av-evi/salon.webp": {
+"avg": [
+154,
+157,
+153
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/cinarkoy-av-evi/video-kapak.webp": {
+"avg": [
+174,
+176,
+173
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
 "projeler/erenkoy-hk-evi/calisma-odasi.webp": {
 "avg": [
 117,
@@ -1936,6 +2014,100 @@
 720,
 960,
 1497
+]
+},
+"projeler/omerli-fy-villa/kis-bahcesi.webp": {
+"avg": [
+143,
+144,
+139
+],
+"h": 1800,
+"w": 2400,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-fy-villa/stor-bahce.webp": {
+"avg": [
+166,
+169,
+165
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-fy-villa/stor-kose.webp": {
+"avg": [
+149,
+155,
+146
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-fy-villa/stor-mekanizma.webp": {
+"avg": [
+145,
+148,
+145
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-fy-villa/stor-zincir.webp": {
+"avg": [
+156,
+159,
+152
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"projeler/omerli-fy-villa/video-kapak.webp": {
+"avg": [
+156,
+156,
+149
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
 ]
 },
 "projeler/omerli-kasaba-bg-evi/bahce-kapisi.webp": {
@@ -4799,6 +4971,54 @@
 1600
 ]
 },
+"urunler/motorlu-jaluzi/eskitme-genis.webp": {
+"avg": [
+143,
+129,
+101
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"urunler/motorlu-jaluzi/eskitme-ip.webp": {
+"avg": [
+112,
+94,
+55
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
+"urunler/motorlu-jaluzi/eskitme-yakin.webp": {
+"avg": [
+155,
+139,
+117
+],
+"h": 2400,
+"w": 1800,
+"widths": [
+240,
+480,
+720,
+960,
+1600
+]
+},
 "urunler/motorlu-jaluzi/kanat-acisi.webp": {
 "avg": [
 115,
@@ -6382,6 +6602,20 @@
 161,
 159,
 149
+],
+"h": 1280,
+"w": 720,
+"widths": [
+240,
+480,
+720
+]
+},
+"urunler/video/motorlu-jaluzi-kumanda.webp": {
+"avg": [
+113,
+101,
+72
 ],
 "h": 1280,
 "w": 720,
