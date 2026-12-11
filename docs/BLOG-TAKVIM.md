@@ -36,11 +36,12 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-08 | Hazır | kornis-mi-ray-mi | Korniş mi ray mı? Tavan rayı, duvar rayı ve rustik boru farkı (yedek konu 1) — *korniş mi ray mı* |
 | ✅ 2026-12-09 | Hazır | perde-nasil-yikanir | Perde nasıl yıkanır? Tül, fon ve stor için bakım rehberi — *perde yıkama* |
 | ✅ 2026-12-10 | Hazır | villa-perde-secimi | Villa ve lüks konutlar için perde seçimi |
+| ✅ 2026-12-11 | Hazır | dosemelik-kumas-secimi | Döşemelik kumaş seçimi: dayanıklılık, doku ve bakım (yedek konu 2) — *döşemelik kumaş seçimi* |
 
 ## Yedek konular (takvim bitince sırayla)
 
 1. ~~Korniş mi ray mı? Tavan rayı, duvar rayı ve rustik boru farkı~~ (2026-12-08'de yayınlandı)
-2. Döşemelik kumaş seçimi: dayanıklılık, doku ve bakım
+2. ~~Döşemelik kumaş seçimi: dayanıklılık, doku ve bakım~~ (2026-12-11'de yayınlandı)
 3. Jaluzi perde: ahşap ve alüminyum farkı, hangi odaya uygun
 4. Çocuk odası için perde ve duvar kağıdı seçimi
 5. Mutfak ve banyo pencereleri için perde seçimi
