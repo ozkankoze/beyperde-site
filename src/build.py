@@ -190,6 +190,18 @@ def btn_wa(lang, text, label=None, cls='btn btn-wa'):
     return f'<a class="{cls}" href="{e(wa_link(text))}" target="_blank" rel="noopener nofollow" data-wa>{ICON["wa"]}<span>{label}</span></a>'
 
 
+APPT_TXT = {
+    'b': {'tr': 'Randevu ile çalışıyoruz.', 'en': 'We work by appointment.', 'ar': 'نعمل بنظام المواعيد.'},
+    's': {'tr': 'Ofis ziyareti ve evde ölçü için size ayrılan saatte, numuneler hazır sizi bekler.',
+          'en': 'For an office visit or a home measurement, your samples are ready at the time set aside for you.',
+          'ar': 'لزيارة المكتب أو القياس في المنزل، تكون العينات جاهزة في الموعد المخصص لك.'},
+    'btn': {'tr': 'Randevu al', 'en': 'Book a visit', 'ar': 'احجز موعدًا'},
+    'wa': {'tr': 'Merhaba, randevu almak istiyorum.', 'en': 'Hello, I would like to book an appointment.', 'ar': 'مرحبًا، أود حجز موعد.'},
+}
+APPT_ICON = ('<svg class="appt-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">'
+             '<rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 9.5h17M8 3v4M16 3v4M8 13.5h2M14 13.5h2M8 16.5h2"/></svg>')
+
+
 def header(lang, path, avail, nav=''):
     items = [('urunler', 'nav_products'), ('katalog', 'nav_catalog'), ('projeler', 'nav_projects'),
              ('hakkimizda', 'nav_about'), ('iletisim', 'nav_contact')]
@@ -239,7 +251,11 @@ def header(lang, path, avail, nav=''):
         for l in LANGS if l in avail)
     lang_block = f'<ul class="lang" aria-label="{ui("language", lang)}">{langs}</ul>' if len(avail) > 1 else ''
     mlangs = ''.join(f'<li><a href="{url(l, path)}" hreflang="{l}" lang="{l}"{" aria-current=\"true\"" if l == lang else ""}>{D.UI["lang_name"][l]}</a></li>' for l in LANGS if l in avail)
+    at = APPT_TXT
+    appt = (f'<div class="appt"><div class="appt-in">{APPT_ICON}<p class="appt-t"><b>{e(at["b"][lang])}</b> <span class="appt-sub">{e(at["s"][lang])}</span></p>'
+            f'<a class="appt-btn" href="{e(wa_link(at["wa"][lang]))}" target="_blank" rel="noopener nofollow" data-wa>{e(at["btn"][lang])}<span aria-hidden="true">→</span></a></div></div>')
     return f'''<header class="site-header" data-header>
+  {appt}
   <div class="hdr">
     <a class="logo" href="{url(lang)}" aria-label="{ui('brand', lang)} — {ui('nav_home', lang)}">
       <img class="logo-l" src="/brand/logo-cream-96.webp" srcset="/brand/logo-cream-96.webp 1x, /brand/logo-cream-192.webp 2x" width="96" height="95" alt="">

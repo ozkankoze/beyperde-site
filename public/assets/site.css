@@ -1323,3 +1323,23 @@ html:not(.js) #stage,html:not(.js) .iprod,html:not(.js) #ioutro,html:not(.js) .r
 .hl-t{font-size:13px;font-weight:500;letter-spacing:.02em;color:var(--ink);text-align:center;line-height:1.3}
 .pj-hl a:hover .hl-ring{border-color:var(--ink);border-width:2.5px;padding:2px}
 .lp-card .kicker{margin-top:4px}.lp-sys{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:2px 0 0}.lp-sys li{font-size:12px;padding:3px 10px;border:1px solid var(--line-2);border-radius:999px;opacity:.85}
+
+/* randevu şeridi */
+:root{--appt-h:44px}
+body{padding-top:var(--appt-h)}
+html{scroll-padding-top:calc(96px + var(--appt-h))}
+.appt{background:#2a2019;color:#f3ebdf;border-bottom:1px solid rgba(201,164,106,.35);padding-top:env(safe-area-inset-top,0px)}
+.site-header .hdr{padding-top:10px}
+.appt-in{height:var(--appt-h);max-width:1320px;margin-inline:auto;padding-left:var(--gut);padding-right:var(--gut-e);display:flex;align-items:center;justify-content:center;gap:14px;font-size:14px;line-height:1.3}
+.appt-ic{width:18px;height:18px;color:#c9a46a;flex:none}
+.appt-t{min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.appt-t b{font-weight:600}
+.appt-sub{color:rgba(243,235,223,.74)}
+.appt-btn{flex:none;display:inline-flex;align-items:center;gap:6px;background:#c9a46a;color:#2a2019;text-decoration:none;font-weight:600;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;padding:6px 14px;border-radius:999px;transition:background .25s}
+.appt-btn:hover{background:#d8b77f}
+.appt-btn:focus-visible{outline:2px solid #f3ebdf;outline-offset:2px}
+:root[lang="ar"] .appt-btn{letter-spacing:0;text-transform:none}
+:root[lang="ar"] .appt-btn span{display:inline-block;transform:scaleX(-1)}
+@media (max-width:1180px){.appt-sub{display:none}}
+@media (max-width:640px){.appt-in{justify-content:space-between;gap:10px;font-size:13.5px}.appt-btn{padding:6px 12px;font-size:12px}}
+@media (max-width:360px){.appt-ic{display:none}}

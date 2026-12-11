@@ -17,8 +17,8 @@
     const y = scrollY;
     if (hdr) {
       let solid = true;
-      if (intro) solid = intro.getBoundingClientRect().bottom < 90;
-      else if (hero) solid = hero.getBoundingClientRect().bottom < 90;
+      if (intro) solid = intro.getBoundingClientRect().bottom < 134;
+      else if (hero) solid = hero.getBoundingClientRect().bottom < 134;
       hdr.classList.toggle('solid', solid);
       // içerikte aşağı inerken gizle, yukarı çıkınca göster
       const hide = solid && y > lastY + 4 && y > 600 && !d.body.classList.contains('locked');
