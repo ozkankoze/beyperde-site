@@ -37,7 +37,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-09 | Hazır | perde-nasil-yikanir | Perde nasıl yıkanır? Tül, fon ve stor için bakım rehberi — *perde yıkama* |
 | ✅ 2026-12-10 | Hazır | villa-perde-secimi | Villa ve lüks konutlar için perde seçimi |
 | ✅ 2026-12-11 | Hazır | dosemelik-kumas-secimi | Döşemelik kumaş seçimi: dayanıklılık, doku ve bakım (yedek konu 2) — *döşemelik kumaş seçimi* |
-| 2026-12-12 | Yazılacak | yuksek-tavan-perde | Yüksek tavanlı ve loft evlerde perde: ray, boy ve kumaş seçimi — *yüksek tavan perde, loft perde* |
+| ✅ 2026-12-12 | Hazır | yuksek-tavan-perde | Yüksek tavanlı ve loft evlerde perde: ray, boy ve kumaş seçimi — *yüksek tavan perde, loft perde* |
 | 2026-12-13 | Yazılacak | karartma-perde | Karartma perde: yatak odası ve sinema odası için tam karanlık — *karartma perde* (blackout-perde-nedir yazısından farklı açı: oda bazlı uygulama) |
 | 2026-12-14 | Yazılacak | mutfak-perdesi-modelleri | Mutfak perdesi modelleri: stor, zebra, jaluzi ve kısa tül — *mutfak perdesi* |
 | 2026-12-15 | Yazılacak | salon-jaluzi-perde | Salonda jaluzi: ahşap mı alüminyum mu? — *salon jaluzi perde* |
