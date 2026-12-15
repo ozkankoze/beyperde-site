@@ -40,7 +40,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-12 | Hazır | yuksek-tavan-perde | Yüksek tavanlı ve loft evlerde perde: ray, boy ve kumaş seçimi — *yüksek tavan perde, loft perde* |
 | ✅ 2026-12-13 | Hazır | karartma-perde | Karartma perde: yatak odası ve sinema odası için tam karanlık — *karartma perde* (blackout-perde-nedir yazısından farklı açı: oda bazlı uygulama) |
 | ✅ 2026-12-14 | Hazır | mutfak-perdesi-modelleri | Mutfak perdesi modelleri: stor, zebra, jaluzi ve kısa tül — *mutfak perdesi* |
-| 2026-12-15 | Yazılacak | salon-jaluzi-perde | Salonda jaluzi: ahşap mı alüminyum mu? — *salon jaluzi perde* |
+| ✅ 2026-12-15 | Hazır | salon-jaluzi-perde | Salonda jaluzi: ahşap mı alüminyum mu? — *salon jaluzi perde* |
 | 2026-12-16 | Yazılacak | kornis-montaji | Korniş montajı: duvar, tavan ve alçıpan için dikkat edilecekler — *korniş montajı* |
 | 2026-12-17 | Yazılacak | tasdelen-perde | Taşdelen'de perde: daire ve site evleri için özel dikim — *taşdelen perde, taşdelen perdeci* |
 | 2026-12-18 | Yazılacak | cavusbasi-perde | Çavuşbaşı'nda perde (Beykoz): villa ve müstakil evler — *çavuşbaşı perde* |
