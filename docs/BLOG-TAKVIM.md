@@ -44,7 +44,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-16 | Hazır | kornis-montaji | Korniş montajı: duvar, tavan ve alçıpan için dikkat edilecekler — *korniş montajı* |
 | ✅ 2026-12-17 | Hazır | tasdelen-perde | Taşdelen'de perde: daire ve site evleri için özel dikim — *taşdelen perde, taşdelen perdeci* |
 | ✅ 2026-12-18 | Hazır | cavusbasi-perde | Çavuşbaşı'nda perde (Beykoz): villa ve müstakil evler — *çavuşbaşı perde* |
-| 2026-12-19 | Yazılacak | resadiye-perde | Reşadiye'de perde (Çekmeköy): geniş bahçeli evler ve villalar — *reşadiye perde* |
+| ✅ 2026-12-19 | Hazır | resadiye-perde | Reşadiye'de perde (Çekmeköy): geniş bahçeli evler ve villalar — *reşadiye perde* |
 | 2026-12-20 | Yazılacak | acarkent-motorlu-perde | Acarkent'te motorlu ve otomasyonlu perde (Beykoz) — *acarkent perde, akıllı ev perde* |
 | 2026-12-21 | Yazılacak | polonezkoy-perde | Polonezköy'de perde: orman içindeki ev ve bungalovlar — *polonezköy perde* |
 | 2026-12-22 | Yazılacak | cam-tavan-perdesi | Cam tavan perdesi: güneş, ısı ve motorlu çözümler — *cam tavan perdesi* |
