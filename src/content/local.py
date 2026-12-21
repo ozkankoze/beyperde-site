@@ -12,6 +12,7 @@ REGIONS = {
             ('Kumaşı önce ofiste görün', "Çekmeköy'de oturuyorsanız işe ofisimizde başlamak kolay. Randevu alıp gelin; tül, fon ve stor kumaşlarını, duvar kağıdı kartelalarını ve ray sistemlerini birlikte inceleyelim. Aklınızdaki odanın fotoğraflarını getirirseniz seçenekleri daraltmak hızlanır."),
             ('Ölçü, dikim ve montaj aynı ekipten', 'Ölçüye geldiğimizde pencerenin yönünü ve günün ışığını not ederiz; kartelalar yanımızda olur, kumaşı kendi ışığınızda, kendi mobilyalarınızın yanında görürsünüz. Perdeler atölyemizde ölçünüze göre dikilir ve siparişler 3–8 iş günü içinde hazırlanır. Montajı kendi ekibimiz yapar.'),
             ('Daire ve sitelerde sık sorulanlar', "Boydan pencereli salonlarda tül ve fonu tavandaki çift kanallı bir rayda iki katman olarak planlamak hem gündüz hem gece için rahat bir çözüm. Yatak ve çocuk odalarında karartma stor ya da astarlı fon perde uyku düzenine yardımcı olur. Mutfak ve çalışma odalarında ise ışığı açısıyla ayarlayan jaluziler pratiktir."),
+            ('Hizmet verdiğimiz mahalleler', "Çekmeköy'ün tüm mahallelerine ölçü, montaj ve bakım için geliyoruz: Hüseyinli, Koçullu, Kirazlıdere, Sultançiftliği, Taşdelen, Soğukpınar, Sırapınar, Reşadiye, Ömerli, Nişantepe, Mimar Sinan, Merkez, Mehmet Akif, Ekşioğlu, Çamlık, Aydınlar ve Hamidiye. Ofisimiz ve atölyemiz Ekşioğlu Mahallesi'nde; randevunuzu WhatsApp'tan birlikte planlayalım."),
         ],
         'products': ['tul-perde', 'fon-perde', 'stor-perde', 'jaluzi-perde', 'vinyl', 'non-woven'],
         'faq': [
