@@ -71,6 +71,17 @@ a.prt-ph:hover img,a:hover>.prt-ph img{transform:scale(1.035)}
 .prt-scroll span{position:absolute;inset:0;background:var(--pp-ivory);animation:prt-drip 2.4s var(--ease) infinite}
 @keyframes prt-drip{0%{transform:translateY(-100%)}60%,100%{transform:translateY(100%)}}
 
+/* hero, geniş ekran: solda espresso metin alanı, sağda dikey mimari fotoğraf (çözünürlük korunur) */
+@media (min-width:901px){
+  .prt-hero{background:var(--pp-espresso);align-items:center}
+  .prt-hero-media{inset:0 0 0 42%}
+  .prt-hero-img{object-position:50% 30%}
+  .prt-hero-shade{background:linear-gradient(90deg,var(--pp-espresso) 0%,var(--pp-espresso) 42%,rgba(48,39,32,.55) 50%,rgba(48,39,32,0) 62%),linear-gradient(180deg,rgba(28,25,22,.5) 0%,rgba(28,25,22,0) 22%)}
+  .prt-hero-in{padding-block:170px 110px}
+  .prt-hero-in>*{max-inline-size:min(600px,40vw)}
+  .prt-hero .prt-display{font-size:clamp(44px,4.4vw,76px)}
+}
+
 /* manifesto */
 .prt-man-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(40px,7vw,128px);align-items:center}
 .prt-ph-tall{aspect-ratio:4/5}
@@ -239,7 +250,8 @@ a.prt-ph:hover img,a:hover>.prt-ph img{transform:scale(1.035)}
   .prt-hint{margin:0}
 }
 @media (max-width:640px){
-  .prt-hero-shade{background:linear-gradient(180deg,rgba(28,25,22,.55) 0%,rgba(28,25,22,.45) 35%,rgba(28,25,22,.82) 62%,rgba(28,25,22,.94) 100%)}
+  .prt-hero-shade{background:linear-gradient(180deg,rgba(28,25,22,.45) 0%,rgba(28,25,22,.12) 22%,rgba(28,25,22,.55) 46%,rgba(28,25,22,.9) 66%,rgba(28,25,22,.96) 100%)}
+  .prt-hero-img{object-position:72% 0%}
   .prt-pj-grid{grid-template-columns:1fr}
   .prt-pj:nth-child(2n){margin-block-start:0}
   .prt-steps{grid-template-columns:1fr}

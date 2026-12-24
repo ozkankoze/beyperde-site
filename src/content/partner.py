@@ -21,10 +21,9 @@ META = {
 }
 
 HERO = {
-    'img': 'projeler/sile-fy-villa/salon-capraz-tul',
-    'alt': T('Şile’de bir villanın salonunda çapraz toplanmış boydan tüller ve siyah fon perde',
-             'Full-height sheers gathered crosswise and a black drape in the living room of a villa in Şile'),
-    'img_m': 'projeler/ormankoy/salon-genel',   # telefonda dikey kadraj
+    'img': 'projeler/ormankoy/tavan-plicell',
+    'alt': T('Ormanköy’de yüksek tavanlı salon: avizelerin üstünde tavan plise perde ve boydan tüller',
+             'A high-ceilinged living room in Ormanköy: roof pleated blinds above the chandeliers and full-height sheers'),
     'k': 'BEYPERDE PRO PARTNER',
     'h1': T('Seçkin Projeler İçin<br>Güçlü Bir Çözüm Ortaklığı.', 'A Strong Solutions Partnership<br>for Distinguished Projects.'),
     'p': T('İç mimarlık ofisleri, mimarlık ofisleri ve lüks konut projeleri için perde, duvar kağıdı ve motorlu sistemlerde proje bazlı ticari teklif, numune ve teknik destek.',

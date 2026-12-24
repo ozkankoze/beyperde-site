@@ -16,17 +16,6 @@ def render_partner(G):
     css = open(os.path.join(G['ROOT'], 'src', 'assets', 'partner.css')).read().strip()
     projects = {p['slug']: p for p in PJ.PROJECTS}
 
-    def hero_pic(desk, mob, alt):
-        # sanat yönetimi: geniş ekranda yatay, telefonda dikey kadraj
-        def ss(k, ext):
-            m = G['IMG'][k + '.webp']
-            return ', '.join(f'/img/{k}-{w}.{ext} {w}w' for w in m['widths'])
-        mm = G['IMG'][mob + '.webp']
-        return (f'<picture><source media="(min-width: 821px)" type="image/avif" srcset="{ss(desk, "avif")}" sizes="100vw">'
-                f'<source media="(min-width: 821px)" type="image/webp" srcset="{ss(desk, "webp")}" sizes="100vw">'
-                f'<source type="image/avif" srcset="{ss(mob, "avif")}" sizes="100vw"><source type="image/webp" srcset="{ss(mob, "webp")}" sizes="100vw">'
-                f'<img class="prt-hero-img" src="/img/{mob}-960.webp" width="{mm["w"]}" height="{mm["h"]}" alt="{e(alt)}" fetchpriority="high" loading="eager" decoding="async"></picture>')
-
     def pname(slug, lang):
         return tx(D.PRODUCTS[slug][1], lang) if slug in D.PRODUCTS else ''
 
@@ -39,7 +28,7 @@ def render_partner(G):
 
         # ---------------- hero
         hero = f'''<section class="prt-hero" aria-labelledby="prt-h1">
-  <div class="prt-hero-media" data-pp-parallax>{hero_pic(H['img'], H['img_m'], t(H['alt']))}</div>
+  <div class="prt-hero-media" data-pp-parallax>{picture(H['img'], t(H['alt']), '(min-width: 901px) 56vw, 100vw', 'prt-hero-img', eager=True)}</div>
   <div class="prt-hero-shade" aria-hidden="true"></div>
   <div class="wrap prt-hero-in">
     {crumbs}
