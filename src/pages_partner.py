@@ -42,12 +42,15 @@ def render_partner(G):
   <a class="prt-scroll" href="#manifesto"><span class="prt-scroll-t">{e(t(H['scroll']))}</span><span class="prt-scroll-l" aria-hidden="true"></span></a>
 </section>'''
 
-        # ---------------- 2. manifesto: yalnızca tipografi
+        # ---------------- 2. manifesto: küçük dikey görsel + kısa metin
         statement = f'''<section class="prt-statement" id="manifesto" aria-label="{e(t(ST['k']))}">
   <div class="prt-wrap prt-statement-in">
-    <p class="prt-eyebrow" data-prt-reveal>{e(t(ST['k']))}</p>
-    <p class="prt-quote" data-prt-reveal>{e(t(ST['p']))}</p>
-    <p class="prt-sign" data-prt-reveal>{e(t(ST['sign']))}</p>
+    <figure class="prt-st-fig prt-mask" data-prt-reveal>{picture(ST['img'], t(ST['alt']), '(max-width: 900px) 60vw, 22vw')}</figure>
+    <div class="prt-st-text">
+      <p class="prt-eyebrow" data-prt-reveal>{e(t(ST['k']))}</p>
+      <p class="prt-quote" data-prt-reveal>{e(t(ST['p']))}</p>
+      <p class="prt-sign" data-prt-reveal>{e(t(ST['sign']))}</p>
+    </div>
   </div>
 </section>'''
 
@@ -81,16 +84,16 @@ def render_partner(G):
             if not pj or not G['has_img'](img):
                 continue
             href = url(lang, 'projeler/' + slug)
-            sizes = '(max-width: 900px) 100vw, 60vw' if kind == 'wide' else '(max-width: 900px) 100vw, 36vw'
+            sizes = '(max-width: 640px) 100vw, (max-width: 1100px) 50vw, 32vw'
             tiles += f'''<a class="prt-tile prt-tile-{kind} prt-t{i + 1}" href="{href}" data-prt-reveal>
       <div class="prt-tile-media prt-mask">{picture(img, '', sizes)}</div>
       <div class="prt-tile-cap"><span class="prt-tile-n">{i + 1:02d}</span><h3>{e(t(pj['h1']))}</h3><p>{e(t(pj['location']))}</p><span class="prt-tile-more">{e(t(PF['view']))}{arrow}</span></div>
     </a>'''
         portfolio = f'''<section class="prt-portfolio" id="portfoy" aria-labelledby="prt-pf-h">
   <div class="prt-wrap">
-    <div class="prt-pf-head"><p class="prt-eyebrow prt-eyebrow-light" data-prt-reveal>{e(t(PF['k']))}</p><h2 class="prt-h2" id="prt-pf-h" data-prt-reveal>{e(t(PF['h']))}</h2><p class="prt-pf-note" data-prt-reveal>{e(t(PF['note']))}</p></div>
+    <div class="prt-pf-head"><div><p class="prt-eyebrow prt-eyebrow-light" data-prt-reveal>{e(t(PF['k']))}</p><h2 class="prt-h3" id="prt-pf-h" data-prt-reveal>{e(t(PF['h']))}</h2></div><a class="prt-pf-link" href="{url(lang, 'projeler')}">{e(t(PF['all']))}{arrow}</a></div>
     <div class="prt-gallery">{tiles}</div>
-    <p class="prt-pf-all"><a class="prt-cta prt-cta-light" href="{url(lang, 'projeler')}"><span>{e(t(PF['all']))}</span>{arrow}</a></p>
+    <p class="prt-pf-note" data-prt-reveal>{e(t(PF['note']))}</p>
   </div>
 </section>'''
 

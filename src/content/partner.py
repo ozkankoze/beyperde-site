@@ -39,6 +39,8 @@ STATEMENT = {
     'p': T('Mimari projelerde estetik, işlevsellik ve uygulama kalitesi birbirinden ayrılmaz. Tasarım aşamasından son montaja kadar profesyonellerin yanında, her projeye özel çözümler geliştiriyoruz.',
            'In architectural projects, aesthetics, function and installation quality are inseparable. From the design stage to the final installation we work beside professionals, developing solutions specific to each project.'),
     'sign': T('Bey Perde · Çekmeköy, İstanbul', 'Bey Perde · Çekmeköy, Istanbul'),
+    'img': 'projeler/beykasri-konaklari-mb-evi/renso-top',
+    'alt': T('Beykasrı Konakları’nda renso ile toplanmış fon perde', 'A drape gathered with a holdback at Beykasrı Konakları'),
 }
 
 ADV = {
