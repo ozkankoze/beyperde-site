@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
-"""Beyperde Pro Partner sayfası (/tr/pro-partner, /en/pro-partner) metinleri.
+"""Beyperde Pro Partner sayfası (/tr/pro-partner, /en/pro-partner) metinleri — V3 (yeniden tasarım).
 
-Metinler Bey Perde'nin hazırladığı brifinge dayanır. İskonto, komisyon, ücretsiz hizmet ya da teslim süresi gibi
-ticari taahhüt eklenmemiştir. Proje bilgileri content/projects.py'den gelir (uydurma proje yok).
+Metinler Bey Perde'nin brifine dayanır. İskonto, komisyon, ücretsiz hizmet ya da teslim süresi gibi ticari taahhüt
+eklenmemiştir. Tüm görseller sitedeki gerçek Bey Perde uygulama fotoğraflarıdır; proje bilgileri content/projects.py'den gelir.
 """
 
 
@@ -21,88 +21,77 @@ META = {
 }
 
 HERO = {
-    'img': 'projeler/ormankoy/tavan-plicell',
-    'alt': T('Ormanköy’de yüksek tavanlı salon: avizelerin üstünde tavan plise perde ve boydan tüller',
-             'A high-ceilinged living room in Ormanköy: roof pleated blinds above the chandeliers and full-height sheers'),
+    'img': 'urunler/fon-perde/manzarali-salon',
+    'alt': T('Havuza ve bahçeye bakan geniş bir villa salonu; iki yana toplanmış tülleri koyu kahve fon perdeler çerçeveliyor',
+             'A large villa living room overlooking a pool and garden; dark brown drapes frame sheers gathered to either side'),
     'k': 'BEYPERDE PRO PARTNER',
-    'h1': T('Seçkin Projeler İçin<br>Güçlü Bir Çözüm Ortaklığı.', 'A Strong Solutions Partnership<br>for Distinguished Projects.'),
-    'p': T('İç mimarlık ofisleri, mimarlık ofisleri ve lüks konut projeleri için perde, duvar kağıdı ve motorlu sistemlerde proje bazlı ticari teklif, numune ve teknik destek.',
-           'Project-based commercial proposals, samples and technical support in curtains, wallcoverings and motorised systems for interior design offices, architecture offices and luxury residential projects.'),
-    'cta1': T('Tanışma Görüşmesi Planlayın', 'Plan an Introductory Meeting'),
-    'cta2': T('Ticari avantajlar', 'Commercial benefits'),
-    'note': T('Kısa bir tanışma görüşmesi · Ofisimizde, firmanızda ya da online', 'A short introductory meeting · At our office, yours or online'),
-    'scroll': T('Aşağı kaydırın', 'Scroll down'),
+    'l1': T('Seçkin Mekânlar.', 'Distinguished Spaces.'),
+    'l2': T('Güçlü İş Ortaklıkları.', 'Strong Partnerships.'),
+    'p': T('Mimarlık ve iç mimarlık profesyonellerine özel koleksiyonlar, teknik uzmanlık ve ayrıcalıklı proje çözümleri.',
+           'Curated collections, technical expertise and exclusive project solutions for architecture and interior design professionals.'),
+    'cta': T('Tanışma Görüşmesi Planlayın', 'Plan an Introductory Meeting'),
+    'side': T('İstanbul · Mimarlar, iç mimarlar ve proje firmaları için', 'Istanbul · For architects, interior designers and project firms'),
+    'scroll': T('Keşfedin', 'Discover'),
 }
 
-MANIFEST = {
+STATEMENT = {
     'k': T('Manifesto', 'Manifesto'),
-    'h': T('Bir Tedarikçiden Daha Fazlası.', 'More Than a Supplier.'),
-    'p': [T('Mimari projelerde estetik, işlevsellik ve uygulama kalitesi birbirinden ayrılmaz. Tasarım aşamasından son montaja kadar profesyonellerin yanında, her projeye özel çözümler geliştiriyoruz.',
-            'In architectural projects, aesthetics, function and installation quality are inseparable. From the design stage to the final installation we work beside professionals, developing solutions specific to each project.')],
-    'img1': 'projeler/greenland-villalari-bgc-evi/merdiven',
-    'alt1': T('Greenland Villaları’nda avizeli merdiven boşluğunda dalga dikişli fon perde', 'Wave curtains in a stairwell with pendant lights at Greenland Villas'),
-    'img2': 'projeler/beykasri-konaklari-mb-evi/pile-tul',
-    'alt2': T('Beykasrı Konakları’nda pileli fon perde ve tülün kumaş detayı', 'Fabric detail of a pleated drape and sheer at Beykasrı Konakları'),
-    'cap': T('Greenland Villaları · Beykasrı Konakları', 'Greenland Villas · Beykasrı Konakları'),
+    'p': T('Mimari projelerde estetik, işlevsellik ve uygulama kalitesi birbirinden ayrılmaz. Tasarım aşamasından son montaja kadar profesyonellerin yanında, her projeye özel çözümler geliştiriyoruz.',
+           'In architectural projects, aesthetics, function and installation quality are inseparable. From the design stage to the final installation we work beside professionals, developing solutions specific to each project.'),
+    'sign': T('Bey Perde · Çekmeköy, İstanbul', 'Bey Perde · Çekmeköy, Istanbul'),
 }
 
 ADV = {
-    'k': T('Ticari avantajlar', 'Commercial benefits'),
-    'h': T('İç mimarlar, mimarlık ofisleri ve lüks konut projeleri için.', 'For interior designers, architecture offices and luxury residential projects.'),
-    'main': [
-        (T('Projeye Özel Fiyatlandırma', 'Project-Based Pricing'),
-         T('İş ortaklarına yönelik proje bazlı ticari teklif seçenekleri.', 'Project-based commercial proposals for our partners.')),
-        (T('Numune Desteği', 'Sample Support'),
-         T('Malzeme ve kumaş seçim süreçlerinde profesyonel numune desteği.', 'Professional sample support while materials and fabrics are being selected.')),
-        (T('Teknik Danışmanlık', 'Technical Consultancy'),
-         T('Mekanizma, montaj detayı, motorlu sistem ve mimari uyumluluk konusunda danışmanlık.', 'Advice on mechanisms, installation details, motorised systems and architectural compatibility.')),
-        (T('Proje Koordinasyonu', 'Project Coordination'),
-         T('Tekliften uygulamaya kadar iş ortağıyla koordineli süreç yönetimi.', 'Process management coordinated with our partner, from proposal to installation.')),
-    ],
-    'more': [T('Premium koleksiyonlar', 'Premium collections'), T('Yerinde keşif ve ölçü', 'On-site survey and measuring'),
-             T('Özel üretim ve kendi ekibimizle montaj', 'Custom production, installed by our own team'), T('Satış sonrası destek', 'After-sales support')],
-}
-
-SECTORS = {
-    'k': T('Çözüm ortaklığı alanları', 'Partnership areas'),
-    'h': T('Kimlerle çalışıyoruz?', 'Who we work with'),
-    'cta': T('Görüşme planlayın', 'Plan a meeting'),
+    'k': T('İş ortaklığı avantajları', 'Partnership benefits'),
+    'h': T('Projeniz için ayrıcalıklar.', 'Privileges for your project.'),
     'items': [
-        ('ic-mimarlik', T('İç Mimarlık ve Mimarlık Ofisleri', 'Interior Design and Architecture Offices'),
-         T('Tasarım konseptinize uygun perde, duvar kağıdı ve mekanizma seçimi.', 'Curtains, wallcoverings and mechanisms chosen to fit your concept.')),
-        ('villa', T('Villa ve Rezidans Projeleri', 'Villa and Residence Projects'),
-         T('Tek villadan çok birimli konut projelerine kadar ölçü, üretim ve montaj.', 'Measuring, production and installation, from a single villa to multi-unit residences.')),
-        ('gayrimenkul', T('Lüks Gayrimenkul Danışmanları', 'Luxury Real Estate Advisers'),
-         T('Yönlendirdiğiniz yeni konut sahiplerine ölçüden montaja eşlik.', 'We accompany the new homeowners you refer from measuring to installation.')),
-        ('mobilya', T('Premium Mobilya Firmaları', 'Premium Furniture Companies'),
-         T('Mobilya koleksiyonuyla birlikte değerlendirilen kumaş ve tonlar.', 'Fabrics and tones considered together with the furniture collection.')),
-        ('akilli-ev', T('Akıllı Ev Sistemleri', 'Smart Home Systems'),
-         T('Teknik uyumluluk değerlendirmesiyle motorlu perde çözümleri.', 'Motorised curtain solutions with a technical compatibility review.')),
+        (T('Projeye Özel Fiyatlandırma', 'Project-Based Pricing'),
+         T('İş ortaklarımıza proje bazlı ticari teklif seçenekleri sunuyoruz.', 'We offer our partners project-based commercial proposals.'),
+         'projeler/sile-akcekese/salon-yemek', T('Açık planlı salon ve yemek alanında boydan tül ve fon perdeler', 'Full-height sheers and drapes in an open-plan living and dining area')),
+        (T('Premium Koleksiyonlar', 'Premium Collections'),
+         T('Projenin mimari karakterine uygun kumaş, perde, duvar kağıdı ve dekoratif halı seçenekleri.', 'Fabrics, curtains, wallcoverings and decorative rugs chosen for the architectural character of the project.'),
+         'projeler/beykasri-konaklari-mb-evi/desenli-fon', T('Desenli fon perdenin kumaş dokusu', 'The texture of a patterned drape fabric')),
+        (T('Numune Desteği', 'Sample Support'),
+         T('Malzeme ve kumaş seçim süreçlerinde profesyonel numune desteği.', 'Professional sample support while materials and fabrics are selected.'),
+         'projeler/beykasri-konaklari-mb-evi/cizgili-detay', T('Çizgili keten kumaşın yakından görünümü', 'Close-up of a striped linen fabric')),
+        (T('Profesyonel Uygulama', 'Professional Installation'),
+         T('Yerinde keşif ve ölçü, özel üretim ve kendi ekibimizle montaj.', 'On-site survey and measuring, custom production and installation by our own team.'),
+         'projeler/beykasri-konaklari-mb-evi/pile-tavan', T('Tavan rayında düzenli pileli fon perde', 'An evenly pleated drape on a ceiling track')),
     ],
+    'more': [T('Teknik danışmanlık', 'Technical consultancy'), T('Proje koordinasyonu', 'Project coordination'),
+             T('Motorlu sistemler', 'Motorised systems'), T('Satış sonrası destek', 'After-sales support')],
 }
 
 PORTFOLIO = {
     'k': T('Proje portföyü', 'Project portfolio'),
-    'h': T('Mimariyle Bütünleşen Uygulamalar.', 'Installations at One with the Architecture.'),
-    'p': T('Aşağıdaki projelerin tamamı Bey Perde uygulamasıdır; fotoğraflar uygulamalardan.',
-           'All of the projects below were installed by Bey Perde; the photographs are from the installations.'),
-    'slugs': ['ormankoy', 'greenland-villalari-bgc-evi', 'korupark-konaklari-pg-villa', 'beykoz-fd-villa', 'sile-fy-villa', 'omerli-fy-villa'],
-    'type_villa': T('Villa', 'Villa'),
-    'type_home': T('Konut', 'Residence'),
-    'l_loc': T('Lokasyon', 'Location'),
-    'l_type': T('Proje türü', 'Project type'),
-    'l_sol': T('Uygulanan çözümler', 'Solutions'),
-    'more': T('Projeyi inceleyin', 'View the project'),
+    'h': T('Mimariyle bütünleşen uygulamalar.', 'Installations at one with the architecture.'),
+    'note': T('Tüm fotoğraflar Bey Perde uygulamalarından.', 'All photographs are from Bey Perde installations.'),
+    # (proje, görsel, yerleşim)
+    'items': [
+        ('sile-fy-villa', 'projeler/sile-fy-villa/salon-capraz-tul', 'wide'),
+        ('ormankoy', 'projeler/ormankoy/tavan-plicell', 'tall'),
+        ('korupark-konaklari-pg-villa', 'projeler/korupark-konaklari-pg-villa/salon', 'tall'),
+        ('omerli-kasaba-bg-evi', 'projeler/omerli-kasaba-bg-evi/salon-genis', 'wide'),
+        ('greenland-villalari-bgc-evi', 'projeler/greenland-villalari-bgc-evi/merdiven', 'tall'),
+        ('beykoz-fd-villa', 'projeler/beykoz-fd-villa/salon', 'tall'),
+    ],
+    'view': T('Projeyi inceleyin', 'View project'),
     'all': T('Tüm projeler', 'All projects'),
+}
+
+SECTORS = {
+    'k': T('Birlikte çalıştıklarımız', 'Who we work with'),
+    'items': [T('İç mimarlık ofisleri', 'Interior design offices'), T('Mimarlık ofisleri', 'Architecture offices'),
+              T('Villa ve rezidans projeleri', 'Villa and residence projects'), T('Lüks gayrimenkul danışmanları', 'Luxury real estate advisers'),
+              T('Premium mobilya firmaları', 'Premium furniture companies'), T('Akıllı ev sistemleri', 'Smart home systems')],
 }
 
 COLLECTIONS = {
     'k': T('Koleksiyonlar', 'Collections'),
     'h': T('Projeye göre seçilen malzemeler.', 'Materials chosen for the project.'),
-    'hint': T('Kaydırarak inceleyin', 'Scroll to explore'),
     'items': [
-        (T('Tül perde', 'Sheer curtains'), T('Işığı süzen, keten ve file dokular', 'Light-filtering linen and voile textures'), 'urunler/perde/tul-perde', 'tul-perde'),
-        (T('Fon perde', 'Drapes'), T('Pileli, dalga ve klasik dikişler', 'Pleated, wave and classic headings'), 'urunler/perde/fon-perde', 'fon-perde'),
+        (T('Tül perde', 'Sheer curtains'), T('Işığı süzen keten ve file dokular', 'Light-filtering linen and voile textures'), 'urunler/perde/tul-perde', 'tul-perde'),
+        (T('Fon perde', 'Drapes'), T('Pileli, dalga ve klasik dikişler', 'Pleated, wave and classic headings'), 'urunler/perde/fon-perde', 'urunler/fon-perde/tv-duvari'),
         (T('Motorlu perde sistemleri', 'Motorised systems'), T('Kumanda ya da telefonla kontrol', 'Controlled by remote or phone'), 'urunler/perde/motorlu-perde', 'urunler/motorlu-perde-1'),
         (T('Ahşap jaluzi', 'Wooden blinds'), T('Kanat açısı ayarlanan doğal ahşap', 'Natural wood with adjustable slats'), 'urunler/perde/jaluzi-perde', 'urunler/jaluzi-perde/ceviz'),
         (T('Mekanizmalı perde', 'Mechanised blinds'), T('Stor, katlamalı, plise ve dikey', 'Roller, Roman, pleated and vertical'), 'urunler/perde/katlamali-perde', 'urunler/katlamali-perde/kenar-bantli-pencere'),
@@ -112,36 +101,38 @@ COLLECTIONS = {
 }
 
 PROCESS = {
-    'k': T('İş ortaklığı süreci', 'How we work together'),
-    'h': T('Birlikte Tasarlayalım.', 'Let’s Design Together.'),
+    'k': T('Süreç', 'Process'),
+    'h': T('Dört adımda iş ortaklığı.', 'A partnership in four steps.'),
     'steps': [
-        (T('Tanışma', 'Introduction'), T('Firmanızı ve proje yaklaşımınızı tanımak için bir görüşme gerçekleştiriyoruz.', 'We meet to get to know your firm and your approach to projects.')),
-        (T('Proje Değerlendirmesi', 'Project Review'), T('Mimari konsepti, ihtiyaçları ve uygun malzeme seçeneklerini birlikte değerlendiriyoruz.', 'We review the architectural concept, requirements and suitable material options together.')),
-        (T('Teklif ve Planlama', 'Proposal and Planning'), T('Projeye özel teklif, numune ve uygulama detaylarını belirliyoruz.', 'We define the project-specific proposal, samples and installation details.')),
-        (T('Uygulama', 'Installation'), T('Üretim, montaj ve sonrası destek süreçlerini koordineli biçimde yürütüyoruz.', 'We carry out production, installation and after-sales support in a coordinated way.')),
+        (T('Tanışma', 'Introduction'), T('Firmanızı ve proje yaklaşımınızı tanımak için bir görüşme.', 'A meeting to get to know your firm and your approach.')),
+        (T('Proje değerlendirmesi', 'Project review'), T('Mimari konsepti, ihtiyaçları ve uygun malzemeleri birlikte değerlendiriyoruz.', 'We review the concept, requirements and suitable materials together.')),
+        (T('Teklif ve planlama', 'Proposal and planning'), T('Projeye özel teklif, numune ve uygulama detayları.', 'Project-specific proposal, samples and installation details.')),
+        (T('Uygulama', 'Installation'), T('Üretim, montaj ve sonrası desteği koordineli yürütüyoruz.', 'Coordinated production, installation and after-sales support.')),
     ],
 }
 
 PRIVATE = {
     'k': 'BEYPERDE PRIVATE DESIGN',
-    'h': T('Müşterilerinize Özel Bir Tasarım Deneyimi.', 'A Private Design Experience for Your Clients.'),
-    'p': T('Yönlendirdiğiniz müşterilere kumaş seçiminden montaja kadar kişiye özel bir süreç.',
-           'A personal process from fabric selection to installation for the clients you refer.'),
+    'h': T('Müşterilerinize özel bir tasarım deneyimi.', 'A private design experience for your clients.'),
+    'p': T('Yönlendirdiğiniz müşterilere, kumaş seçiminden montaja kadar kişiye özel bir süreç sunuyoruz.',
+           'For the clients you refer, we offer a personal process from fabric selection to installation.'),
     'items': [T('Kişiye özel tasarım danışmanlığı', 'Personal design consultancy'),
               T('Evde kumaş seçimi', 'Fabric selection at home'),
               T('Villa ve rezidans uygulamaları', 'Villa and residence installations'),
               T('Yerinde ölçü ve keşif', 'On-site measuring and survey'),
               T('Uçtan uca perde çözümleri', 'End-to-end curtain solutions')],
-    'img': 'projeler/sile-akcekese/tutucu-detay',
-    'alt': T('Ahşap boncuklu tutucular ve çizgili keten kumaş', 'Wooden bead holdbacks and striped linen fabric'),
+    'img': 'projeler/korupark-konaklari-pg-villa/salon-gece',
+    'alt': T('Korupark Konakları’nda akşam ışığında pliseli fon ve tül', 'Pleated drapes and sheers in evening light at Korupark Konakları'),
+    'img2': 'projeler/sile-akcekese/tutucu-detay',
+    'alt2': T('Ahşap boncuklu tutucular ve çizgili keten kumaş', 'Wooden bead holdbacks and striped linen fabric'),
     'cta': T('Görüşme planlayın', 'Plan a meeting'),
 }
 
 FORM = {
-    'k': T('Tanışma randevusu', 'Introductory meeting'),
-    'h': T('Birlikte Yeni Projeler Hayata Geçirelim.', 'Let’s Bring New Projects to Life Together.'),
-    'p': T('Koleksiyonlarımızı ve iş ortaklığı modelimizi kısa bir görüşmede paylaşalım. Dört bilgi yeterli; size uygun gün ve saat için biz dönüş yapıyoruz.',
-           'Let us share our collections and partnership model in a short meeting. Four details are enough; we will get back to you to arrange a suitable day and time.'),
+    'k': T('Tanışma görüşmesi', 'Introductory meeting'),
+    'h': T('Birlikte Tasarlayalım.', 'Let’s Design Together.'),
+    'p': T('Koleksiyonlarımızı ve iş ortaklığı modelimizi kısa bir görüşmede paylaşalım. Size uygun gün ve saat için biz dönüş yapıyoruz.',
+           'Let us share our collections and partnership model in a short meeting. We will get back to you to arrange a suitable day and time.'),
     'firma': T('Firma adı', 'Company name'),
     'ad': T('Yetkili adı', 'Contact name'),
     'alan': T('Faaliyet alanı', 'Field of activity'),
@@ -162,29 +153,24 @@ FORM = {
     'extra': T('Ek bilgiler', 'More details'),
     'web': T('Web sitesi veya Instagram adresi', 'Website or Instagram'),
     'web_ph': T('ornek.com ya da @ofisiniz', 'example.com or @yourstudio'),
-    'gorusme': T('Tercih edilen görüşme şekli', 'Preferred meeting type'),
-    'gorusmeler': [('ofis', T('Ofisimizde yüz yüze görüşme', 'In person at our office')),
-                   ('firma', T('Firmanızda yüz yüze görüşme', 'In person at your office')),
-                   ('online', T('Online görüşme', 'Online meeting'))],
+    'gorusme': T('Görüşme tercihi', 'Meeting preference'),
+    'gorusmeler': [('ofis', T('Ofisimizde', 'At our office')),
+                   ('firma', T('Firmanızda', 'At your office')),
+                   ('online', T('Online', 'Online'))],
     'not': T('Notunuz', 'Your note'),
-    'not_ph': T('Proje türü, takvim ya da özellikle konuşmak istedikleriniz', 'Project type, timeline or anything you would like to discuss'),
+    'not_ph': T('Proje türü, takvim ya da konuşmak istedikleriniz', 'Project type, timeline or anything you would like to discuss'),
     'opt': T('isteğe bağlı', 'optional'),
     'consent': T('Bilgilerimin görüşme planlaması amacıyla işlenmesine ilişkin {link} okudum.', 'I have read the {link} on processing my details to arrange the meeting.'),
     'consent_link': T('KVKK aydınlatma metnini', 'privacy notice (KVKK)'),
     'send': T('Tanışma Görüşmesi Planlayın', 'Plan an Introductory Meeting'),
-    'sticky': T('Tanışma Görüşmesi Planlayın', 'Plan an Introductory Meeting'),
-    'hdr_cta': T('Görüşme Planlayın', 'Plan a Meeting'),
-    'bar_b': T('Beyperde Pro Partner', 'Beyperde Pro Partner'),
-    'bar_s': T('Mimarlar, iç mimarlar ve proje firmaları için tanışma görüşmesi.', 'Introductory meetings for architects, interior designers and project firms.'),
     'sending': T('Gönderiliyor…', 'Sending…'),
     'ok': T('İlginiz için teşekkür ederiz. Beyperde Pro Partner ekibi görüşme planlaması için sizinle iletişime geçecektir.',
             'Thank you for your interest. The Beyperde Pro Partner team will contact you to arrange the meeting.'),
-    'err_required': T('Bu alan gerekli.', 'This field is required.'),
-    'err_name': T('Lütfen adınızı ve soyadınızı yazın.', 'Please enter your full name.'),
+    'err_name': T('Lütfen yetkili adını yazın.', 'Please enter the contact name.'),
     'err_firma': T('Lütfen firma adını yazın.', 'Please enter the company name.'),
     'err_email': T('Geçerli bir e-posta adresi yazın.', 'Enter a valid email address.'),
     'err_phone': T('Geçerli bir telefon numarası yazın.', 'Enter a valid phone number.'),
-    'err_select': T('Lütfen bir seçenek belirleyin.', 'Please choose an option.'),
+    'err_select': T('Lütfen bir görüşme tercihi seçin.', 'Please choose a meeting preference.'),
     'err_consent': T('Devam etmek için aydınlatma metnini onaylayın.', 'Please confirm you have read the privacy notice.'),
     'err_summary': T('Lütfen işaretli alanları kontrol edin.', 'Please check the highlighted fields.'),
     'err_unconfigured': T('Başvuru sistemi şu anda kurulum aşamasında; formunuz kaydedilmedi. Lütfen bizi telefonla ya da WhatsApp üzerinden arayın.',
@@ -192,9 +178,13 @@ FORM = {
     'err_server': T('Formunuz şu anda gönderilemedi. Lütfen biraz sonra tekrar deneyin ya da bizi arayın.', 'Your form could not be sent right now. Please try again shortly or call us.'),
     'err_rate': T('Kısa sürede çok fazla deneme yapıldı. Lütfen birkaç dakika sonra tekrar deneyin.', 'Too many attempts in a short time. Please try again in a few minutes.'),
     'err_network': T('Bağlantı kurulamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.', 'Could not connect. Check your connection and try again.'),
-    'alt_contact': T('Doğrudan ulaşmak isterseniz', 'Prefer to reach us directly?'),
+    'alt_contact': T('ya da doğrudan', 'or directly'),
     'wa_text': T('Merhaba, Beyperde Pro Partner iş ortaklığı hakkında görüşmek istiyorum.', 'Hello, I would like to talk about the Beyperde Pro Partner programme.'),
     'office': T('Randevulu ofis · Çekmeköy, İstanbul', 'Office by appointment · Çekmeköy, Istanbul'),
+    'sticky': T('Tanışma Görüşmesi Planlayın', 'Plan an Introductory Meeting'),
+    'hdr_cta': T('Görüşme Planlayın', 'Plan a Meeting'),
+    'bar_b': T('Beyperde Pro Partner', 'Beyperde Pro Partner'),
+    'bar_s': T('Mimarlar, iç mimarlar ve proje firmaları için tanışma görüşmesi.', 'Introductory meetings for architects, interior designers and project firms.'),
 }
 
 FOOT_LINK = T('Pro Partner', 'Pro Partner')

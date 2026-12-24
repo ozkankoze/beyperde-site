@@ -10,7 +10,7 @@ Mimarlar, iç mimarlar ve premium konut projeleri için B2B iş ortaklığı say
 | `src/pages_partner.py` | Sayfayı üretir (`python3 src/build.py`) |
 | `src/assets/partner.css` | Sayfaya özel stil (yalnızca bu sayfaya satır içi eklenir) |
 | `src/assets/partner.js` | Kaydırma animasyonları, parallax, koleksiyon şeridi, form, ölçüm olayları |
-| `src/static/fonts/cormorant-garamond-*.woff2` | Serif başlık yazı tipi (SIL OFL 1.1, kendi sunucumuzdan) |
+| `src/static/fonts/bodoni-moda-*.woff2` | Başlık yazı tipi Bodoni Moda, değişken optik boyut (SIL OFL 1.1, kendi sunucumuzdan) |
 | `api/partner.js` | Başvuru API'si: doğrulama, bal küpü, hız sınırı, kayıt, isteğe bağlı e-posta bildirimi |
 | `src/admin/admin.js` → "Pro Partner" | Başvuru yönetimi: durum, görüşme tarihi, notlar, filtre, CSV ve Excel dışa aktarma |
 | `tests/partner.test.js` | API birim testleri |

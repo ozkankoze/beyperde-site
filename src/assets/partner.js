@@ -22,15 +22,15 @@
   $$('[data-consent="all"]').forEach((b) => b.addEventListener('click', () => setTimeout(() => track('pp_page_view', { utm_source: attr.utm_source || '', utm_campaign: attr.utm_campaign || '' }), 300), { once: true }));
 
   /* ---------- kaydırınca beliren içerik ---------- */
-  const rev = $$('[data-pp-reveal]');
-  if (reduce || !('IntersectionObserver' in w)) rev.forEach((el) => el.classList.add('is-in'));
+  const rev = $$('[data-prt-reveal]');
+  if (reduce || !('IntersectionObserver' in w)) { rev.forEach((el) => el.classList.add('is-in')); $$('[data-prt-line]').forEach((l) => l.classList.add('is-in')); }
   else {
     const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    rev.forEach((el, i) => { if (el.closest('.prt-hero')) el.style.transitionDelay = (i * 0.12) + 's'; io.observe(el); });
+    rev.forEach((el, i) => { if (el.closest('.prt-hero')) el.style.transitionDelay = (0.7 + (i % 3) * 0.15) + 's'; io.observe(el); });
   }
 
   /* ---------- hafif parallax (yalnızca transform; azaltılmış hareket tercihinde kapalı) ---------- */
-  const par = $$('[data-pp-parallax]');
+  const par = $$('[data-prt-parallax]');
   if (!reduce && par.length && w.matchMedia('(min-width: 900px)').matches) {
     let ticking = false;
     const run = () => {
@@ -39,7 +39,7 @@
       par.forEach((el) => {
         const r = el.getBoundingClientRect();
         if (r.bottom < -100 || r.top > vh + 100) return;
-        const k = parseFloat(el.dataset.ppParallax) || 0.12;
+        const k = parseFloat(el.dataset.prtParallax) || 0.12;
         const off = ((r.top + r.height / 2) - vh / 2) * -k;
         const img = el.matches('.prt-hero-media') ? el : el.querySelector('img');
         if (img) img.style.transform = `translate3d(0,${off.toFixed(1)}px,0)` + (img === el ? '' : ' scale(1.12)');
@@ -59,14 +59,24 @@
     new IntersectionObserver(([en]) => { formIn = en.isIntersecting; upd(); }, { threshold: 0.05 }).observe(formSec);
   }
 
-  /* ---------- koleksiyon şeridi ---------- */
-  const rail = $('[data-pp-rail-track]');
-  $$('[data-pp-rail]').forEach((b) => b.addEventListener('click', () => {
-    if (!rail) return;
-    const step = (rail.querySelector('.prt-col') || rail).getBoundingClientRect().width + 24;
-    const dir = (d.documentElement.dir === 'rtl' ? -1 : 1) * Number(b.dataset.ppRail);
-    rail.scrollBy({ left: dir * step, behavior: reduce ? 'auto' : 'smooth' });
-  }));
+  /* ---------- hero başlığı: satır satır maske açılışı ---------- */
+  const lines = $$('[data-prt-line]');
+  requestAnimationFrame(() => lines.forEach((l, i) => { l.style.transitionDelay = (0.25 + i * 0.18) + 's'; l.classList.add('is-in'); }));
+
+  /* ---------- avantajlar: metin ilerledikçe sabit çerçevedeki görsel maskeyle değişir ---------- */
+  const frames = $$('[data-prt-frame]');
+  if (frames.length && 'IntersectionObserver' in w) {
+    const show = (i) => frames.forEach((f) => f.classList.toggle('is-on', f.dataset.prtFrame === String(i)));
+    const so = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) show(en.target.dataset.prtStep); }), { rootMargin: '-45% 0px -45% 0px' });
+    $$('[data-prt-step]').forEach((el) => so.observe(el));
+  }
+
+  /* ---------- koleksiyon dizini: klavye odağında da önizleme ---------- */
+  $$('[data-prt-preview]').forEach((a) => {
+    const li = a.closest('li');
+    a.addEventListener('focus', () => li.classList.add('is-hover'));
+    a.addEventListener('blur', () => li.classList.remove('is-hover'));
+  });
 
   /* ---------- CTA tıklamaları ve sektöre göre ön seçim ---------- */
   $$('[data-pp-cta]').forEach((a) => a.addEventListener('click', () => {
@@ -77,10 +87,10 @@
   }));
 
   /* ---------- form ---------- */
-  const form = $('[data-pp-form]');
+  const form = $('[data-prt-form]');
   if (!form) return;
   let msgs = {};
-  try { msgs = JSON.parse($('template[data-pp-msgs]', form).content.textContent); } catch (_) { msgs = {}; }
+  try { msgs = JSON.parse($('template[data-prt-msgs]', form).content.textContent); } catch (_) { msgs = {}; }
   const status = $('.prt-status', form), summary = $('.prt-summary', form), btn = $('button[type=submit]', form);
   const tField = form.querySelector('input[name=t]');
   if (tField) tField.value = String(Date.now());
@@ -107,7 +117,7 @@
     return !bad;
   }
   // iletişim: telefon ya da e-postadan en az biri; yazılan biçim geçerli olmalı
-  const cBox = $('[data-pp-contact]', form);
+  const cBox = $('[data-prt-contact]', form);
   function checkContact(final) {
     const tel = form.elements.tel, em = form.elements.eposta;
     const tv = tel.value.trim(), ev2 = em.value.trim();
@@ -118,8 +128,8 @@
     setErr(tel, !!msg, msg);
     return !msg;
   }
-  form.addEventListener('change', (ev) => { if (ev.target.closest('[data-pp-contact]')) { if (cBox.classList.contains('is-err')) checkContact(true); } else if (ev.target.closest('.prt-field.is-err')) check(ev.target); });
-  form.addEventListener('blur', (ev) => { const el = ev.target; if (el.closest('[data-pp-contact]')) { if (el.value) checkContact(false); } else if (el.matches('input,select,textarea') && el.value && el.type !== 'radio') check(el); }, true);
+  form.addEventListener('change', (ev) => { if (ev.target.closest('[data-prt-contact]')) { if (cBox.classList.contains('is-err')) checkContact(true); } else if (ev.target.closest('.prt-field.is-err')) check(ev.target); });
+  form.addEventListener('blur', (ev) => { const el = ev.target; if (el.closest('[data-prt-contact]')) { if (el.value) checkContact(false); } else if (el.matches('input,select,textarea') && el.value && el.type !== 'radio') check(el); }, true);
 
   function say(kind, html) { status.className = 'prt-status ' + kind; status.innerHTML = html; status.focus({ preventScroll: true }); status.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -140,17 +150,17 @@
     Object.assign(body, attr);
     body.sayfa = location.pathname;
 
-    btn.disabled = true; const label = btn.textContent; btn.textContent = msgs.sending || '…';
+    btn.disabled = true; const label = btn.innerHTML; btn.textContent = msgs.sending || '…';
     status.className = 'prt-status'; status.textContent = '';
     let res, j = {};
     try {
       res = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(body) });
       j = await res.json().catch(() => ({}));
     } catch (_) {
-      btn.disabled = false; btn.textContent = label;
+      btn.disabled = false; btn.innerHTML = label;
       return say('err', esc(msgs.err_network || ''));
     }
-    btn.disabled = false; btn.textContent = label;
+    btn.disabled = false; btn.innerHTML = label;
     if (res.ok && j.ok === true && j.id) {
       form.classList.add('is-done');
       say('ok', esc(msgs.ok || ''));
