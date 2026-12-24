@@ -292,6 +292,8 @@ def footer(lang, avail):
         pages.append(('blog', 'nav_blog'))
     pages.append(('iletisim', 'nav_contact'))
     company = ''.join(f'<li><a href="{url(lang, p)}">{ui(k, lang)}</a></li>' for p, k in pages)
+    if lang in ('tr', 'en'):   # Pro Partner sayfası yalnızca TR/EN
+        company += f'<li><a href="{url(lang, "pro-partner")}">Pro Partner</a></li>'
     return f'''<footer class="site-footer">
   <div class="wrap">
     <div class="ft-top">
@@ -592,6 +594,7 @@ from pages_home import render_home          # noqa: E402
 from pages_products import render_products  # noqa: E402
 from pages_misc import render_misc          # noqa: E402
 from pages_blog import render_blog, load_posts  # noqa: E402
+from pages_partner import render_partner  # noqa: E402
 
 
 def copy_static():
@@ -756,6 +759,7 @@ def main():
     render_products(G, catalog)
     render_misc(G, catalog)
     render_blog(G)
+    render_partner(G)
     postprocess()
     sitemap()
     print(f'{len(PAGES_OUT)} sayfa üretildi')
