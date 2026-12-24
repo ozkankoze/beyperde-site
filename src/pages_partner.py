@@ -32,7 +32,7 @@ def render_partner(G):
   <div class="prt-hero-top">{crumbs}</div>
   <div class="prt-hero-in">
     <p class="prt-eyebrow prt-eyebrow-light" data-prt-reveal>{H['k']}</p>
-    <h1 class="prt-display" id="prt-h1"><span class="prt-line"><span data-prt-line>{e(t(H['l1']))}</span></span><span class="prt-line"><em data-prt-line>{e(t(H['l2']))}</em></span></h1>
+    <h1 class="prt-display" id="prt-h1"><span class="prt-line"><span data-prt-line>{e(t(H['l1']))}</span></span><span class="prt-line"><span data-prt-line>{e(t(H['l2']))}</span></span></h1>
     <div class="prt-hero-foot" data-prt-reveal>
       <p class="prt-hero-p">{e(t(H['p']))}</p>
       <a class="prt-cta prt-cta-light" href="#tanisma" data-pp-cta="hero"><span>{e(t(H['cta']))}</span>{arrow}</a>
