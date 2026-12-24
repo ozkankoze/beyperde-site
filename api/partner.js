@@ -31,10 +31,12 @@ function validate(b) {
   const firma = clip(b.firma, 120), ad = clip(b.ad, 80), eposta = clip(b.eposta, 120).toLowerCase(), tel = clip(b.tel, 20);
   if (firma.length < 2) errors.firma = 'required';
   if (ad.length < 3) errors.ad = 'name';
-  if (!ALAN.includes(b.alan)) errors.alan = 'select';
-  if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(eposta)) errors.eposta = 'email';
+  if (b.alan && !ALAN.includes(b.alan)) errors.alan = 'select';   // isteğe bağlı
+  // iletişim: telefon ya da e-postadan en az biri; yazılan biçim geçerli olmalı
   const digits = tel.replace(/\D/g, '');
-  if (digits.length < 10 || digits.length > 15) errors.tel = 'phone';
+  if (!tel && !eposta) errors.iletisim = 'contact';
+  if (tel && (digits.length < 10 || digits.length > 15)) errors.tel = 'phone';
+  if (eposta && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(eposta)) errors.eposta = 'email';
   if (!GORUSME.includes(b.gorusme)) errors.gorusme = 'select';
   if (b.kvkk !== true) errors.kvkk = 'consent';
   const utm = {};
@@ -43,7 +45,7 @@ function validate(b) {
   let refHost = '';
   try { refHost = referrer ? new URL(referrer).hostname.replace(/^www\./, '') : ''; } catch (_) { refHost = ''; }
   const clean = {
-    firma, ad, alan: b.alan, eposta, tel, site: clip(b.site, 200), gorusme: b.gorusme, not: clip(b.not, 1500),
+    firma, ad, alan: ALAN.includes(b.alan) ? b.alan : '', eposta, tel, site: clip(b.site, 200), gorusme: b.gorusme, not: clip(b.not, 1500),
     lang: ['tr', 'en'].includes(b.lang) ? b.lang : 'tr', sayfa: clip(b.sayfa, 200), landing: clip(b.landing, 300), referrer,
     utm, kaynak: utm.utm_source ? `${utm.utm_source}${utm.utm_medium ? ' / ' + utm.utm_medium : ''}` : refHost || 'doğrudan',
   };
@@ -74,7 +76,7 @@ async function notify(env, doc, fetchImpl) {
   if (!key || !to || !from) return 'eksik';
   const r = await (fetchImpl || fetch)('https://api.resend.com/emails', {
     method: 'POST', headers: { Authorization: `Bearer ${key}`, 'Content-Type': 'application/json' },
-    body: JSON.stringify({ from, to: to.split(',').map((s) => s.trim()), subject: `Pro Partner başvurusu: ${doc.firma} (${doc.ad})`, html: emailHtml(doc), reply_to: doc.eposta }),
+    body: JSON.stringify({ from, to: to.split(',').map((s) => s.trim()), subject: `Pro Partner başvurusu: ${doc.firma} (${doc.ad})`, html: emailHtml(doc), reply_to: doc.eposta || undefined }),
   });
   if (!r.ok) throw new Error('resend ' + r.status);
   return 'gonderildi';

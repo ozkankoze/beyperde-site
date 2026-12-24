@@ -35,6 +35,11 @@ Adres ve gönderici doğrulanmadan açmayın:
 Not: beyperde.com'un e-postası Google Workspace'e taşındı; `partner@beyperde.com` adresi ya da takma adı Workspace'te
 açılmadan bildirim açılmamalı.
 
+## Form (V2)
+
+Zorunlu: firma adı, yetkili adı, iletişim bilgisi (telefon ya da e-postadan biri), görüşme tercihi ve KVKK onayı.
+Faaliyet alanı, web sitesi / Instagram ve not "Ek bilgiler (isteğe bağlı)" altında.
+
 ## Başvuru durumları
 
 Yeni başvuru · İletişim kuruldu · Toplantı planlandı · Toplantı gerçekleşti · Teklif aşamasında · Aktif iş ortağı · Takip edilecek · Olumsuz
@@ -50,7 +55,7 @@ UTM değerleri, yönlendiren site ve giriş sayfası oturum boyunca saklanır ve
 | Olay | Ne zaman |
 |---|---|
 | `pp_page_view` | Sayfa açılınca (utm_source, utm_campaign ile) |
-| `pp_cta_click` | Randevu / görüşme düğmelerine tıklanınca (`cta` parametresi hangi düğme olduğunu söyler) |
+| `pp_cta_click` | Görüşme düğmelerine tıklanınca; `cta`: hero, avantajlar, sektor-*, private-design, mobil-sabit, baslik, ust-bant |
 | `pp_form_start` | Forma ilk odaklanınca |
 | `pp_form_error` | Hatalı gönderim denemesinde |
 | `pp_form_submit` | Başvuru sunucuya kaydedilince |

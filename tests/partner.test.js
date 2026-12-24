@@ -40,6 +40,28 @@ test('eksik ve geçersiz alanlar 422 döner', async () => {
   assert.strictEqual(r.code, 422);
   assert.deepStrictEqual(Object.keys(r.body.fields).sort(), ['ad', 'alan', 'eposta', 'firma', 'gorusme', 'kvkk', 'tel']);
 });
+test('telefon ve e-posta ikisi de boşsa iletişim hatası', async () => {
+  const r = await call(createHandler({ env: STORE_ENV }), { ...ok(), tel: '', eposta: '' });
+  assert.strictEqual(r.code, 422); assert.deepStrictEqual(Object.keys(r.body.fields), ['iletisim']);
+});
+test('yalnızca 4 zorunlu bilgiyle (telefon) başvuru kaydedilir', async () => {
+  const db = {};
+  const r = await call(createHandler({ env: STORE_ENV, fetch: fakeFetch(db) }), { firma: 'Stüdyo', ad: 'Ece Ak', tel: '0532 000 00 00', gorusme: 'ofis', kvkk: true, t: Date.now() - 10000 });
+  assert.strictEqual(r.code, 200); assert.ok(r.body.id);
+  const saved = JSON.parse(db['bp:admin:partnerler'][r.body.id]);
+  assert.strictEqual(saved.alan, ''); assert.strictEqual(saved.eposta, ''); assert.strictEqual(saved.kaynak, 'doğrudan');
+});
+test('yalnızca e-postayla başvuru kaydedilir', async () => {
+  const r = await call(createHandler({ env: STORE_ENV, fetch: fakeFetch({}) }), { firma: 'Stüdyo', ad: 'Ece Ak', eposta: 'ece@studyo.com', gorusme: 'online', kvkk: true, t: Date.now() - 10000 });
+  assert.strictEqual(r.code, 200); assert.ok(r.body.id);
+});
+test('veri deposu hatası 502 döner, başarı dönmez', async () => {
+  const f = async () => ({ ok: false, status: 500, json: async () => ({ error: 'down' }) });
+  const orig = console.error; console.error = () => {};
+  const r = await call(createHandler({ env: STORE_ENV, fetch: f }), ok());
+  console.error = orig;
+  assert.strictEqual(r.code, 502); assert.strictEqual(r.body.ok, false);
+});
 test('veri deposu yoksa 503 döner, başarı dönmez', async () => {
   const r = await call(createHandler({ env: {} }), ok());
   assert.strictEqual(r.code, 503); assert.strictEqual(r.body.ok, false);

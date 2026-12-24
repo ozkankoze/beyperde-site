@@ -9,7 +9,7 @@
   /* ---------- başlık ---------- */
   const hdr = $('[data-header]');
   const intro = $('[data-intro]');
-  const hero = $('.pj-hero, .pp-hero');
+  const hero = $('.pj-hero, .prt-hero');
   const wa = $('[data-wa-float]');
   let lastY = scrollY, ticking = false;
   function onScroll() {

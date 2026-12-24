@@ -18,13 +18,15 @@
   if (!attr.landing) attr.landing = (location.pathname + location.search).slice(0, 300);
   try { sessionStorage.setItem('bp-pp-attr', JSON.stringify(attr)); } catch (_) { /* gizli pencere */ }
   track('pp_page_view', { utm_source: attr.utm_source || '', utm_campaign: attr.utm_campaign || '' });
+  // ilk ziyarette çerez izni sayfa açıldıktan sonra verilirse sayfa görüntüleme olayını izinden sonra bir kez daha gönder
+  $$('[data-consent="all"]').forEach((b) => b.addEventListener('click', () => setTimeout(() => track('pp_page_view', { utm_source: attr.utm_source || '', utm_campaign: attr.utm_campaign || '' }), 300), { once: true }));
 
   /* ---------- kaydırınca beliren içerik ---------- */
   const rev = $$('[data-pp-reveal]');
   if (reduce || !('IntersectionObserver' in w)) rev.forEach((el) => el.classList.add('is-in'));
   else {
     const io = new IntersectionObserver((ents) => ents.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); } }), { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
-    rev.forEach((el, i) => { if (el.closest('.pp-hero')) el.style.transitionDelay = (i * 0.12) + 's'; io.observe(el); });
+    rev.forEach((el, i) => { if (el.closest('.prt-hero')) el.style.transitionDelay = (i * 0.12) + 's'; io.observe(el); });
   }
 
   /* ---------- hafif parallax (yalnızca transform; azaltılmış hareket tercihinde kapalı) ---------- */
@@ -39,7 +41,7 @@
         if (r.bottom < -100 || r.top > vh + 100) return;
         const k = parseFloat(el.dataset.ppParallax) || 0.12;
         const off = ((r.top + r.height / 2) - vh / 2) * -k;
-        const img = el.matches('.pp-hero-media') ? el : el.querySelector('img');
+        const img = el.matches('.prt-hero-media') ? el : el.querySelector('img');
         if (img) img.style.transform = `translate3d(0,${off.toFixed(1)}px,0)` + (img === el ? '' : ' scale(1.12)');
       });
     };
@@ -47,11 +49,21 @@
     run();
   }
 
+  /* ---------- mobil sabit toplantı CTA'sı: hero geçilince görünür, form görünürken gizlenir ---------- */
+  const sticky = $('[data-pp-sticky]'), heroEl = $('.prt-hero'), formSec = $('#tanisma');
+  if (sticky && heroEl && formSec && 'IntersectionObserver' in w) {
+    sticky.hidden = false;
+    let heroIn = true, formIn = false;
+    const upd = () => sticky.classList.toggle('is-on', !heroIn && !formIn);
+    new IntersectionObserver(([en]) => { heroIn = en.isIntersecting; upd(); }, { threshold: 0.15 }).observe(heroEl);
+    new IntersectionObserver(([en]) => { formIn = en.isIntersecting; upd(); }, { threshold: 0.05 }).observe(formSec);
+  }
+
   /* ---------- koleksiyon şeridi ---------- */
   const rail = $('[data-pp-rail-track]');
   $$('[data-pp-rail]').forEach((b) => b.addEventListener('click', () => {
     if (!rail) return;
-    const step = (rail.querySelector('.pp-col') || rail).getBoundingClientRect().width + 24;
+    const step = (rail.querySelector('.prt-col') || rail).getBoundingClientRect().width + 24;
     const dir = (d.documentElement.dir === 'rtl' ? -1 : 1) * Number(b.dataset.ppRail);
     rail.scrollBy({ left: dir * step, behavior: reduce ? 'auto' : 'smooth' });
   }));
@@ -59,9 +71,9 @@
   /* ---------- CTA tıklamaları ve sektöre göre ön seçim ---------- */
   $$('[data-pp-cta]').forEach((a) => a.addEventListener('click', () => {
     track('pp_cta_click', { cta: a.dataset.ppCta });
-    const sel = $('#pp-alan');
+    const sel = $('#prt-alan');
     const map = { 'ic-mimarlik': 'ic-mimarlik', villa: 'gelistirici', gayrimenkul: 'gayrimenkul', mobilya: 'mobilya', 'akilli-ev': 'akilli-ev' };
-    if (sel && a.dataset.ppAlan && !sel.value && map[a.dataset.ppAlan]) sel.value = map[a.dataset.ppAlan];
+    if (sel && a.dataset.ppAlan && !sel.value && map[a.dataset.ppAlan]) { sel.value = map[a.dataset.ppAlan]; const det = sel.closest('details'); if (det) det.open = true; }
   }));
 
   /* ---------- form ---------- */
@@ -69,7 +81,7 @@
   if (!form) return;
   let msgs = {};
   try { msgs = JSON.parse($('template[data-pp-msgs]', form).content.textContent); } catch (_) { msgs = {}; }
-  const status = $('.pp-status', form), summary = $('.pp-summary', form), btn = $('button[type=submit]', form);
+  const status = $('.prt-status', form), summary = $('.prt-summary', form), btn = $('button[type=submit]', form);
   const tField = form.querySelector('input[name=t]');
   if (tField) tField.value = String(Date.now());
   let started = false;
@@ -78,8 +90,8 @@
   const emailOk = (v) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
   const phoneOk = (v) => { const n = v.replace(/\D/g, ''); return n.length >= 10 && n.length <= 15; };
   function setErr(field, on, msg) {
-    const box = field.closest('.pp-field'); if (!box) return;
-    const p = $('.pp-ferr', box);
+    const box = field.closest('.prt-field'); if (!box) return;
+    const p = $('.prt-ferr', box);
     box.classList.toggle('is-err', on);
     if (p) { p.hidden = !on; p.textContent = on ? msg : ''; }
     $$('input,select,textarea', box).forEach((i) => { if (on) i.setAttribute('aria-invalid', 'true'); else i.removeAttribute('aria-invalid'); });
@@ -90,16 +102,26 @@
     if (el.type === 'checkbox') bad = el.required && !el.checked;
     else if (el.type === 'radio') bad = !form.querySelector(`input[name="${el.name}"]:checked`);
     else if (el.required && !v) bad = true;
-    else if (el.name === 'eposta' && v) bad = !emailOk(v);
-    else if (el.name === 'tel' && v) bad = !phoneOk(v);
     else if (el.minLength > 0 && v && v.length < el.minLength) bad = true;
     setErr(el, bad, el.dataset.err || '');
     return !bad;
   }
-  form.addEventListener('change', (ev) => { if (ev.target.closest('.pp-field.is-err')) check(ev.target); });
-  form.addEventListener('blur', (ev) => { const el = ev.target; if (el.matches('input,select,textarea') && el.value && el.type !== 'radio') check(el); }, true);
+  // iletişim: telefon ya da e-postadan en az biri; yazılan biçim geçerli olmalı
+  const cBox = $('[data-pp-contact]', form);
+  function checkContact(final) {
+    const tel = form.elements.tel, em = form.elements.eposta;
+    const tv = tel.value.trim(), ev2 = em.value.trim();
+    let msg = '';
+    if (tv && !phoneOk(tv)) msg = tel.dataset.err;
+    else if (ev2 && !emailOk(ev2)) msg = em.dataset.err;
+    else if (final && !tv && !ev2) msg = cBox.dataset.err;
+    setErr(tel, !!msg, msg);
+    return !msg;
+  }
+  form.addEventListener('change', (ev) => { if (ev.target.closest('[data-pp-contact]')) { if (cBox.classList.contains('is-err')) checkContact(true); } else if (ev.target.closest('.prt-field.is-err')) check(ev.target); });
+  form.addEventListener('blur', (ev) => { const el = ev.target; if (el.closest('[data-pp-contact]')) { if (el.value) checkContact(false); } else if (el.matches('input,select,textarea') && el.value && el.type !== 'radio') check(el); }, true);
 
-  function say(kind, html) { status.className = 'pp-status ' + kind; status.innerHTML = html; status.focus({ preventScroll: true }); status.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
+  function say(kind, html) { status.className = 'prt-status ' + kind; status.innerHTML = html; status.focus({ preventScroll: true }); status.scrollIntoView({ block: 'center', behavior: reduce ? 'auto' : 'smooth' }); }
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   form.addEventListener('submit', async (ev) => {
@@ -107,7 +129,7 @@
     const els = $$('input[required],select[required],textarea[required]', form);
     const seen = new Set(); let ok = true, first = null;
     els.forEach((el) => { if (el.type === 'radio') { if (seen.has(el.name)) return; seen.add(el.name); } if (!check(el)) { ok = false; first = first || el; } });
-    ['eposta', 'tel'].forEach((n) => { const el = form.elements[n]; if (el && el.value && !check(el)) { ok = false; first = first || el; } });
+    if (!checkContact(true)) { ok = false; first = first || form.elements.tel; }
     summary.hidden = ok;
     if (!ok) { first.focus(); track('pp_form_error'); return; }
 
@@ -119,7 +141,7 @@
     body.sayfa = location.pathname;
 
     btn.disabled = true; const label = btn.textContent; btn.textContent = msgs.sending || '…';
-    status.className = 'pp-status'; status.textContent = '';
+    status.className = 'prt-status'; status.textContent = '';
     let res, j = {};
     try {
       res = await fetch(form.action, { method: 'POST', headers: { 'Content-Type': 'application/json' }, credentials: 'same-origin', body: JSON.stringify(body) });
@@ -138,7 +160,10 @@
       return;
     }
     if (res.status === 422 && j.fields) {
-      Object.keys(j.fields).forEach((k) => { const el = form.elements[k]; const one = el && (el.length && !el.tagName ? el[0] : el); if (one) setErr(one, true, one.dataset.err || ''); });
+      Object.keys(j.fields).forEach((k) => {
+        if (k === 'iletisim' || k === 'tel' || k === 'eposta') { const el = form.elements[k === 'iletisim' ? 'tel' : k]; setErr(el, true, k === 'iletisim' ? cBox.dataset.err : el.dataset.err); return; }
+        const el = form.elements[k]; const one = el && (el.length && !el.tagName ? el[0] : el); if (one) setErr(one, true, one.dataset.err || '');
+      });
       summary.hidden = false;
       return;
     }
