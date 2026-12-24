@@ -64,6 +64,8 @@ for _slug, _p in MD.NEW_PRODUCTS.items():
     RAW[f'perde/{_slug}'] = {_l: {'imgs': list(_imgs), 'alts': {'/' + k + '.jpg': (a if _l == 'tr' else b) for k, a, b in _p['imgs']},
                                   'h1': _p['name'][0 if _l == 'tr' else 1], 'specs': [], 'faq': [], 'sections': [],
                                   **_p['tr' if _l == 'tr' else 'en']} for _l in ('tr', 'en', 'ar')}
+from content import partner as PTN  # noqa: E402
+D.UI['nav_partner'] = {'tr': 'Pro Partner', 'en': 'Pro Partner', 'ar': 'Pro Partner'}
 COMPARE = json.load(open(os.path.join(ROOT, 'src', 'content', 'compare.json')))
 def _asset_version():
     # içerik özeti: dosyalar her değiştiğinde adres değişir, tarayıcı önbelleği eski sürümü kullanamaz
@@ -205,6 +207,9 @@ APPT_ICON = ('<svg class="appt-ic" viewBox="0 0 24 24" fill="none" stroke="curre
 def header(lang, path, avail, nav=''):
     items = [('urunler', 'nav_products'), ('katalog', 'nav_catalog'), ('projeler', 'nav_projects'),
              ('hakkimizda', 'nav_about'), ('iletisim', 'nav_contact')]
+    if lang in ('tr', 'en'):   # Pro Partner sayfası yalnızca TR/EN
+        items.append((PTN.PATH, 'nav_partner'))
+    pp = nav == PTN.PATH   # Pro Partner sayfasında bireysel teklif yerine iş ortaklığı görüşmesi öne çıkar
     links = ''.join(f'<li><a href="{url(lang, p)}"{" aria-current=\"page\"" if nav == p else ""}>{ui(k, lang)}</a></li>' for p, k in items)
     blog_li = (f'<li><a href="{url(lang, "blog")}"{" aria-current=\"page\"" if nav == "blog" else ""}>{ui("nav_blog", lang)}</a></li>'
                if globals().get('BLOG_POSTS') else '')
@@ -252,7 +257,13 @@ def header(lang, path, avail, nav=''):
     lang_block = f'<ul class="lang" aria-label="{ui("language", lang)}">{langs}</ul>' if len(avail) > 1 else ''
     mlangs = ''.join(f'<li><a href="{url(l, path)}" hreflang="{l}" lang="{l}"{" aria-current=\"true\"" if l == lang else ""}>{D.UI["lang_name"][l]}</a></li>' for l in LANGS if l in avail)
     at = APPT_TXT
-    appt = (f'<div class="appt"><div class="appt-in">{APPT_ICON}<p class="appt-t"><b>{e(at["b"][lang])}</b> <span class="appt-sub">{e(at["s"][lang])}</span></p>'
+    if pp:
+        F = PTN.FORM
+        appt = (f'<div class="appt"><div class="appt-in">{APPT_ICON}<p class="appt-t"><b>{e(tx(F["bar_b"], lang))}</b> <span class="appt-sub">{e(tx(F["bar_s"], lang))}</span></p>'
+                f'<a class="appt-btn" href="#tanisma" data-pp-cta="ust-bant">{e(tx(F["hdr_cta"], lang))}<span aria-hidden="true">→</span></a></div></div>')
+    else:
+        appt = None
+    appt = appt or (f'<div class="appt"><div class="appt-in">{APPT_ICON}<p class="appt-t"><b>{e(at["b"][lang])}</b> <span class="appt-sub">{e(at["s"][lang])}</span></p>'
             f'<a class="appt-btn" href="{e(wa_link(at["wa"][lang]))}" target="_blank" rel="noopener nofollow" data-wa>{e(at["btn"][lang])}<span aria-hidden="true">→</span></a></div></div>')
     return f'''<header class="site-header" data-header>
   {appt}
@@ -265,7 +276,7 @@ def header(lang, path, avail, nav=''):
     <div class="hdr-end">
       {lang_block}
       <a class="hdr-tel" href="tel:{D.TEL}">{ltr(D.PHONE_DISPLAY)}</a>
-      <a class="btn btn-sm hdr-cta" href="{url(lang, 'iletisim')}#teklif">{ui('get_quote', lang)}</a>
+      {f'<a class="btn btn-sm hdr-cta" href="#tanisma" data-pp-cta="baslik">{e(tx(PTN.FORM["hdr_cta"], lang))}</a>' if pp else f'<a class="btn btn-sm hdr-cta" href="{url(lang, "iletisim")}#teklif">{ui("get_quote", lang)}</a>'}
       <button class="menu-btn" type="button" aria-expanded="false" aria-controls="mmenu" data-menu-open><span class="menu-lines" aria-hidden="true"></span><span class="sr">{ui('menu', lang)}</span></button>
     </div>
   </div>
@@ -292,6 +303,8 @@ def footer(lang, avail):
         pages.append(('blog', 'nav_blog'))
     pages.append(('iletisim', 'nav_contact'))
     company = ''.join(f'<li><a href="{url(lang, p)}">{ui(k, lang)}</a></li>' for p, k in pages)
+    if lang in ('tr', 'en'):   # Pro Partner sayfası yalnızca TR/EN
+        company += f'<li><a href="{url(lang, "pro-partner")}">Pro Partner</a></li>'
     return f'''<footer class="site-footer">
   <div class="wrap">
     <div class="ft-top">
@@ -592,6 +605,7 @@ from pages_home import render_home          # noqa: E402
 from pages_products import render_products  # noqa: E402
 from pages_misc import render_misc          # noqa: E402
 from pages_blog import render_blog, load_posts  # noqa: E402
+from pages_partner import render_partner  # noqa: E402
 
 
 def copy_static():
@@ -756,6 +770,7 @@ def main():
     render_products(G, catalog)
     render_misc(G, catalog)
     render_blog(G)
+    render_partner(G)
     postprocess()
     sitemap()
     print(f'{len(PAGES_OUT)} sayfa üretildi')

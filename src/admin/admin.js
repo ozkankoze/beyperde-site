@@ -39,7 +39,7 @@ async function api(body) {
   j.status = r.status;
   return j;
 }
-const S = { kalemler: [], satislar: [], alislar: [], giderler: [], ayarlar: [], virmanlar: [], cariler: [] };
+const S = { kalemler: [], satislar: [], alislar: [], giderler: [], ayarlar: [], virmanlar: [], cariler: [], partnerler: [] };
 const ayar = () => ({ firma: 'Bey Perde', tel: '0553 596 26 14', adres: 'Ekşioğlu Mah. Kuran Kursu Cad. No:4, Demek Sitesi B Blok, İç Kapı No:12, 34794 Çekmeköy/İstanbul', web: 'beyperde.com', kdv: 20, etiketW: 62, etiketH: 100, vadeGun: 7,
   kategoriler: ['Kira', 'Personel / işçilik', 'Elektrik, su, doğalgaz', 'Yakıt ve ulaşım', 'Reklam', 'Vergi ve SGK', 'Malzeme (sarf)', 'Diğer'],
   hesaplar: ['Nakit kasa', 'Kredi kartı (POS)', 'Banka'], acilis: {}, ...(S.ayarlar.find((a) => a.id === 'genel') || {}) });
@@ -812,6 +812,59 @@ VIEWS.yillik = (m) => {
 };
 
 /* ---------------- pencereler ---------------- */
+/* ---------------- PRO PARTNER BAŞVURULARI (api/partner.js yazar) ---------------- */
+const PP_DURUM = [['yeni', 'Yeni başvuru', 'info'], ['iletisim', 'İletişim kuruldu', 'mut'], ['toplanti', 'Toplantı planlandı', 'warn'], ['gerceklesti', 'Toplantı gerçekleşti', 'mut'], ['teklif', 'Teklif aşamasında', 'warn'], ['aktif', 'Aktif iş ortağı', 'ok'], ['takip', 'Takip edilecek', 'mut'], ['olumsuz', 'Olumsuz', 'bad']];
+const PP_ALAN = { 'ic-mimarlik': 'İç mimarlık ofisi', mimarlik: 'Mimarlık ofisi', gelistirici: 'Villa / rezidans geliştirici', insaat: 'İnşaat firması', gayrimenkul: 'Gayrimenkul danışmanlığı', mobilya: 'Premium mobilya', 'akilli-ev': 'Akıllı ev sistemleri', diger: 'Diğer' };
+const PP_GORUSME = { ofis: 'Ofisimizde', firma: 'Firmasında', online: 'Online' };
+const ppDurum = (k) => { const d = PP_DURUM.find((x) => x[0] === k) || PP_DURUM[0]; return { l: d[1], c: d[2] }; };
+const ppDate = (iso) => (iso ? fmtDate(String(iso).slice(0, 10)) : '');
+const ppGor = (v) => (v ? `${fmtDate(String(v).slice(0, 10))}${String(v).length > 10 ? ' ' + String(v).slice(11, 16) : ''}` : '');
+let ppF = { q: '', durum: '', alan: '', kaynak: '' };
+const ppRows = (list) => list.map((p) => [ppDate(p.tarih), p.firma, p.ad, p.tel, p.eposta, PP_ALAN[p.alan] || p.alan, p.site, PP_GORUSME[p.gorusme] || p.gorusme, ppGor(p.gorusmeTarihi), ppDurum(p.durum).l, p.kaynak, (p.utm || {}).utm_source, (p.utm || {}).utm_medium, (p.utm || {}).utm_campaign, (p.utm || {}).utm_term, (p.utm || {}).utm_content, p.not, p.notlar, p.lang, p.landing]);
+const PP_HDR = ['Başvuru tarihi', 'Firma', 'Yetkili', 'Telefon', 'E-posta', 'Faaliyet alanı', 'Web / Instagram', 'Görüşme tercihi', 'Görüşme tarihi', 'Durum', 'Kaynak', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'Başvuru notu', 'Firma notları', 'Dil', 'Giriş sayfası'];
+function ppCsv(list) {   // Excel (TR) uyumlu: UTF-8 BOM, noktalı virgül ayırıcı; formül enjeksiyonuna karşı = + - @ ile başlayan hücreler kaçışlanır
+  const cell = (v) => { let t = String(v ?? ''); if (/^[=+\-@\t\r]/.test(t)) t = "'" + t; return /[;"\n\r]/.test(t) ? `"${t.replace(/"/g, '""')}"` : t; };
+  return new Blob(['\ufeff' + [PP_HDR, ...ppRows(list)].map((r) => r.map(cell).join(';')).join('\r\n')], { type: 'text/csv;charset=utf-8' });
+}
+VIEWS.partner = (m) => {
+  const all = [...S.partnerler].sort((a, b) => String(b.tarih).localeCompare(a.tarih));
+  const kaynaklar = [...new Set(all.map((p) => p.kaynak).filter(Boolean))].sort();
+  const cnt = (k) => all.filter((p) => (p.durum || 'yeni') === k).length;
+  const filt = () => { const q = ppF.q.toLocaleLowerCase('tr'); return all.filter((p) => (!ppF.durum || (p.durum || 'yeni') === ppF.durum) && (!ppF.alan || p.alan === ppF.alan) && (!ppF.kaynak || p.kaynak === ppF.kaynak) && (!q || `${p.firma} ${p.ad} ${p.eposta} ${p.tel} ${p.notlar} ${p.not}`.toLocaleLowerCase('tr').includes(q))); };
+  const draw = () => {
+    const list = filt();
+    $('#ppb').innerHTML = list.map((p) => `<tr class="click" data-pp="${esc(p.id)}"><td class="mut">${ppDate(p.tarih)}</td><td><b style="font-weight:500">${esc(p.firma)}</b><br><span class="xs mut">${esc(p.ad)}</span></td><td class="sm">${esc(PP_ALAN[p.alan] || p.alan || '')}</td><td class="sm">${esc(PP_GORUSME[p.gorusme] || '')}${p.gorusmeTarihi ? `<br><span class="xs mut">${ppGor(p.gorusmeTarihi)}</span>` : ''}</td><td class="sm mut">${esc(p.kaynak || '')}${p.utm && p.utm.utm_campaign ? `<br><span class="xs">${esc(p.utm.utm_campaign)}</span>` : ''}</td><td>${pill(ppDurum(p.durum))}</td></tr>`).join('') || emptyRow(6, all.length ? 'Filtreye uyan başvuru yok.' : 'Henüz başvuru yok. Başvurular beyperde.com/tr/pro-partner formundan gelir.');
+    $('#ppn').textContent = `${list.length} başvuru`;
+    $$('[data-pp]', m).forEach((r) => (r.onclick = () => ppEdit(S.partnerler.find((p) => p.id === r.dataset.pp))));
+  };
+  m.innerHTML = ph('Pro Partner', 'Mimar, iç mimar ve proje firmalarından gelen tanışma randevusu başvuruları', `<label class="search">${ICON_SEARCH}<span class="sr">Ara</span><input id="ppq" type="search" placeholder="Firma, kişi, e-posta, not" value="${esc(ppF.q)}"></label><button class="btn-o" type="button" id="ppcsv">CSV indir</button><button class="btn-o" type="button" id="ppx">Excel'e Aktar</button>`)
+  + `<section class="kpis">${kpiBox('Toplam başvuru', String(all.length))}${kpiBox('Yeni', String(cnt('yeni')), cnt('yeni') ? 'Dönüş bekliyor' : 'Bekleyen yok', cnt('yeni') ? 'bad' : '')}${kpiBox('Toplantı planlandı', String(cnt('toplanti')))}${kpiBox('Aktif iş ortağı', String(cnt('aktif')))}</section>
+  <section class="card"><div class="ch"><div class="tabs" role="group" aria-label="Durum">${[['', 'Tümü'], ...PP_DURUM].map(([k, l]) => `<button type="button" data-ppd="${k}" aria-pressed="${ppF.durum === k}">${l}${k ? ` (${cnt(k)})` : ''}</button>`).join('')}</div></div>
+    <div class="row" style="gap:12px;flex-wrap:wrap;margin-bottom:12px"><label style="flex-direction:row;align-items:center;gap:8px">Faaliyet alanı<select id="ppa" style="width:auto"><option value="">Tümü</option>${Object.entries(PP_ALAN).map(([k, l]) => `<option value="${k}"${ppF.alan === k ? ' selected' : ''}>${esc(l)}</option>`).join('')}</select></label><label style="flex-direction:row;align-items:center;gap:8px">Kaynak<select id="ppk" style="width:auto"><option value="">Tümü</option>${kaynaklar.map((k) => `<option${ppF.kaynak === k ? ' selected' : ''}>${esc(k)}</option>`).join('')}</select></label><span class="sm mut" id="ppn"></span></div>
+    <div class="tw"><table style="min-width:760px"><thead><tr><th>Tarih</th><th>Firma / Yetkili</th><th>Faaliyet alanı</th><th>Görüşme</th><th>Kaynak</th><th>Durum</th></tr></thead><tbody id="ppb"></tbody></table></div></section>`;
+  $('#ppq').oninput = (e) => { ppF.q = e.target.value; draw(); };
+  $('#ppa').onchange = (e) => { ppF.alan = e.target.value; draw(); };
+  $('#ppk').onchange = (e) => { ppF.kaynak = e.target.value; draw(); };
+  $$('[data-ppd]', m).forEach((b) => (b.onclick = () => { ppF.durum = b.dataset.ppd; $$('[data-ppd]', m).forEach((x) => x.setAttribute('aria-pressed', x === b)); draw(); }));
+  $('#ppcsv').onclick = () => download(ppCsv(filt()), `beyperde-pro-partner-${today()}.csv`);
+  $('#ppx').onclick = () => download(makeXlsx([{ name: 'Pro Partner', cols: PP_HDR.map((h, i) => ({ h, t: i === 0 ? 'd' : 's', w: [12, 26, 20, 16, 26, 24, 24, 14, 16, 18, 18, 14, 14, 18, 14, 14, 40, 40, 6, 30][i] })),
+    rows: filt().map((p) => { const r = ppRows([p])[0]; r[0] = String(p.tarih || '').slice(0, 10); return r; }) }]), `beyperde-pro-partner-${today()}.xlsx`);
+  draw();
+};
+function ppEdit(p) {
+  if (!p) return;
+  const u = p.utm || {}, wa = waLink(p.tel, `Merhaba ${p.ad}, Beyperde Pro Partner başvurunuz için teşekkür ederiz. Tanışma görüşmesini planlamak için size uygun gün ve saati öğrenebilir miyiz?`);
+  const info = [['Firma', p.firma], ['Yetkili', p.ad], ['Faaliyet alanı', PP_ALAN[p.alan] || p.alan], ['Telefon', p.tel], ['E-posta', p.eposta], ['Web / Instagram', p.site], ['Görüşme tercihi', PP_GORUSME[p.gorusme] || p.gorusme], ['Başvuru tarihi', `${ppDate(p.tarih)} ${String(p.tarih || '').slice(11, 16)}`], ['Kaynak', p.kaynak], ['UTM', UTM_TXT(u)], ['Giriş sayfası', p.landing], ['Başvuru notu', p.not]]
+    .filter(([, v]) => v).map(([k, v]) => `<div style="display:grid;grid-template-columns:130px 1fr;gap:10px;padding:6px 0;border-top:1px solid var(--line2)"><span class="sm mut">${esc(k)}</span><span class="sm" style="white-space:pre-wrap;word-break:break-word">${esc(v)}</span></div>`).join('');
+  const site = /^https?:\/\//.test(p.site || '') ? p.site : '';
+  openDlg(`<h2>${esc(p.firma)}</h2><div class="row" style="flex-wrap:wrap;gap:8px">${p.tel ? `<a class="btn-o" href="tel:${esc(String(p.tel).replace(/[^\d+]/g, ''))}">Ara</a>` : ''}${wa ? `<a class="btn-o" href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp</a>` : ''}${p.eposta ? `<a class="btn-o" href="mailto:${esc(p.eposta)}">E-posta</a>` : ''}${site ? `<a class="btn-o" href="${esc(site)}" target="_blank" rel="noopener nofollow">Web sitesi</a>` : ''}</div>
+    <div>${info}</div>
+    <div class="g2">${sel('durum', 'Durum', PP_DURUM.map(([k, l]) => [k, l]), p.durum || 'yeni')}${field('gorusmeTarihi', 'Görüşme tarihi', p.gorusmeTarihi || '', 'datetime-local')}</div>
+    <label>Firma notları<textarea name="notlar" rows="4" maxlength="4000">${esc(p.notlar || '')}</textarea></label>`,
+  async (f) => { const doc = { ...p, durum: f.durum.value, gorusmeTarihi: f.gorusmeTarihi.value, notlar: f.notlar.value.trim() }; return save('partnerler', doc); },
+  async () => remove('partnerler', p.id));
+}
+const UTM_TXT = (u) => ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'].filter((k) => u[k]).map((k) => `${k.slice(4)}: ${u[k]}`).join(' · ');
 function field(id, label, v = '', type = 'text', extra = '') { return `<label>${label}<input id="${id}" name="${id}" type="${type}" value="${esc(v)}" ${extra}></label>`; }
 function sel(id, label, opts, v, extra = '') { return `<label>${label}<select id="${id}" name="${id}" ${extra}>${opts.map(([o, t]) => `<option value="${esc(o)}"${String(o) === String(v) ? ' selected' : ''}>${esc(t)}</option>`).join('')}</select></label>`; }
 const hesapOpts = (v) => ayar().hesaplar.map((h) => `<option${h === (v || H0()) ? ' selected' : ''}>${esc(h)}</option>`).join('');

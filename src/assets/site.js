@@ -9,7 +9,7 @@
   /* ---------- başlık ---------- */
   const hdr = $('[data-header]');
   const intro = $('[data-intro]');
-  const hero = $('.pj-hero');
+  const hero = $('.pj-hero, .prt-hero');
   const wa = $('[data-wa-float]');
   let lastY = scrollY, ticking = false;
   function onScroll() {
@@ -241,4 +241,6 @@
     else if (/^mailto:/.test(href)) track('email_click', where);
   }, { capture: true, passive: true });
   d.addEventListener('bp:lead', (ev) => track('generate_lead', Object.assign({ page_path: location.pathname }, ev.detail || {})));
+  // sayfaya özel ölçüm olayları (ör. Pro Partner): yalnızca izin verilmişse gönderilir; dönüşüm (conversion) olarak işaretlenmez
+  d.addEventListener('bp:track', (ev) => { const x = ev.detail || {}; if (x.name && /^[a-z_]{3,40}$/.test(x.name)) track(x.name, x.params || {}); });
 })();
