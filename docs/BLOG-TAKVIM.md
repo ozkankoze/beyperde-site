@@ -50,7 +50,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-22 | Hazır | cam-tavan-perdesi | Cam tavan perdesi: güneş, ısı ve motorlu çözümler — *cam tavan perdesi* |
 | ✅ 2026-12-23 | Hazır | kis-bahcesi-perdesi | Kış bahçesi perdesi ve tavan motoru — *kış bahçesi perdesi, tavan perde motoru* |
 | ✅ 2026-12-24 | Hazır | plicell-perde-nedir | Plicell (pileli) perde nedir, nereye uygun? — *plicell perde, pileli perde* |
-| 2026-12-25 | Yazılacak | cam-balkon-perdesi | Cam balkon perdesi: stor, zebra ve plicell karşılaştırması — *cam balkon perdesi* |
+| ✅ 2026-12-25 | Hazır | cam-balkon-perdesi | Cam balkon perdesi: stor, zebra ve plicell karşılaştırması — *cam balkon perdesi* |
 | 2026-12-26 | Yazılacak | mekanik-mi-motorlu-perde-mi | Mekanik mi motorlu perde mi? Kullanım, bakım ve uygun alanlar — *motorlu perde mi mekanik perde mi* |
 | 2026-12-27 | Yazılacak | dekoratif-perde-modelleri | Dekoratif perde modelleri: katlı, drapeli ve kuşaklı kullanım — *dekoratif perde* |
 | 2026-12-28 | Yazılacak | perde-aksesuar-modelleri | Perde aksesuar modelleri: rustik başlık, bağlama, kuşak ve rozet — *perde aksesuarları* |
