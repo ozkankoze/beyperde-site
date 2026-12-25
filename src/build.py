@@ -394,7 +394,7 @@ def layout(lang, path, title, desc, body, avail=ALL, nav='', schemas=(), scripts
     locale = {'tr': 'tr_TR', 'en': 'en_GB', 'ar': 'ar_AR'}[lang]
     wa = wa_text or ui('wa_general', lang)
     font_pre = ('<link rel="preload" href="/fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>' if lang == 'ar'
-                else '<link rel="preload" href="/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>')
+                else '<link rel="preload" href="/fonts/newsreader-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>')
     def _src(s):
         if s == 'intro-data':
             v = int(os.path.getmtime(os.path.join(ROOT, 'src', 'static', 'intro', 'data.js'))) if os.path.exists(os.path.join(ROOT, 'src', 'static', 'intro', 'data.js')) else 0

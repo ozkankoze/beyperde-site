@@ -212,8 +212,7 @@ def render_partner(G):
                   'provider': {'@id': D.SITE + '/#isletme'}, 'areaServed': {'@type': 'City', 'name': 'İstanbul'},
                   'audience': {'@type': 'BusinessAudience', 'audienceType': 'Architects, interior designers, developers' if lang == 'en' else 'Mimarlar, iç mimarlar, proje geliştiriciler'},
                   'url': G['abs_url'](lang, path)}
-        head = (f'<link rel="preload" href="/fonts/bodoni-moda-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>'
-                f'<style>{css}</style>')
+        head = f'<style>{css}</style>'
         G['write'](lang, path, G['layout'](lang, path, t(PT.META['title']), t(PT.META['desc']), body, avail=avail, schemas=[cs, schema],
                                            scripts=('partner.js',), og_image=G['og_src'](H['img']), body_cls='has-hero prt-page', nav=PT.PATH,
                                            wa_text=t(F['wa_text']), head_extra=head))
