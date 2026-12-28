@@ -53,7 +53,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-25 | Hazır | cam-balkon-perdesi | Cam balkon perdesi: stor, zebra ve plicell karşılaştırması — *cam balkon perdesi* |
 | ✅ 2026-12-26 | Hazır | mekanik-mi-motorlu-perde-mi | Mekanik mi motorlu perde mi? Kullanım, bakım ve uygun alanlar — *motorlu perde mi mekanik perde mi* |
 | ✅ 2026-12-27 | Hazır | dekoratif-perde-modelleri | Dekoratif perde modelleri: katlı, drapeli ve kuşaklı kullanım — *dekoratif perde* |
-| 2026-12-28 | Yazılacak | perde-aksesuar-modelleri | Perde aksesuar modelleri: rustik başlık, bağlama, kuşak ve rozet — *perde aksesuarları* |
+| ✅ 2026-12-28 | Hazır | perde-aksesuar-modelleri | Perde aksesuar modelleri: rustik başlık, bağlama, kuşak ve rozet — *perde aksesuarları* |
 | 2026-12-29 | Yazılacak | cocuk-odasi-perde | Çocuk odası perdesi: güvenlik, karartma ve renk (yedek konu 4) — *çocuk odası perde* |
 | 2026-12-30 | Yazılacak | yatak-odasi-perde-modelleri | Yatak odası perde modelleri: tül + karartma fon kombinasyonları — *yatak odası perde* |
 | 2026-12-31 | Yazılacak | salon-perde-modelleri | Salon perde modelleri: tül-fon, stor ve motorlu kombinasyonlar — *salon perde modelleri* |
