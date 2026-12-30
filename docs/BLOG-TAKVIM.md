@@ -55,7 +55,7 @@ Hizmet bölgeleri yalnızca şunlardır: **Çekmeköy, Şile, Ağva, Riva, Beyko
 | ✅ 2026-12-27 | Hazır | dekoratif-perde-modelleri | Dekoratif perde modelleri: katlı, drapeli ve kuşaklı kullanım — *dekoratif perde* |
 | ✅ 2026-12-28 | Hazır | perde-aksesuar-modelleri | Perde aksesuar modelleri: rustik başlık, bağlama, kuşak ve rozet — *perde aksesuarları* |
 | ✅ 2026-12-29 | Hazır | cocuk-odasi-perde | Çocuk odası perdesi: güvenlik, karartma ve renk (yedek konu 4) — *çocuk odası perde* |
-| 2026-12-30 | Yazılacak | yatak-odasi-perde-modelleri | Yatak odası perde modelleri: tül + karartma fon kombinasyonları — *yatak odası perde* |
+| ✅ 2026-12-30 | Hazır | yatak-odasi-perde-modelleri | Yatak odası perde modelleri: tül + karartma fon kombinasyonları — *yatak odası perde* |
 | 2026-12-31 | Yazılacak | salon-perde-modelleri | Salon perde modelleri: tül-fon, stor ve motorlu kombinasyonlar — *salon perde modelleri* |
 | 2027-01-01 | Yazılacak | panel-perde-nedir | Panel perde nedir? Geniş cam ve bölme için kayar paneller — *panel perde* |
 | 2027-01-02 | Yazılacak | ofis-perdesi | Ofis perdesi: toplantı odası ve çalışma alanı için stor, zebra, jaluzi — *ofis perdesi* |
